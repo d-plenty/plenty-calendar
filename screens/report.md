@@ -117,8 +117,6 @@ Settings > Customize widget colors
 
 - Settings > Customize widget colors: opened a new screen or dialog
 
-- Settings > Language: opened another app (com.android.settings)
-
 ![Settings > Manage calendars](shots/023-settings-manage-calendars.png)  
 Settings > Manage calendars
 

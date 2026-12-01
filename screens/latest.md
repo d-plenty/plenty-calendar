@@ -1,15 +1,16 @@
 # screens: success
 
-- commit: cf8107818c68fbca2866dcb664345d56e33ae646
+- commit: d96655c6a20f0bfb8b66131e473353c86030ebd3
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46761756207
-- time: 2026-12-01T22:46:35Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46763522272
+- time: 2026-12-01T22:57:43Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/DayEventsAdapter.kt:80:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:117:46 Unchecked cast of 'Any' to 'ArrayList<ListItem>'.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:127:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:213:105 Unchecked cast of 'List<ListItem>' to 'List<ListEvent>'.
@@ -83,7 +84,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796164718589.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796165318128.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -93,10 +94,10 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 56s
+BUILD SUCCESSFUL in 2m 42s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-calendar/plenty-calendar/plenty-apps/tools/screens.py:240: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calendar/plenty-calendar/plenty-apps/tools/screens.py:256: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   tap(find(name) or n)          # change it back
 
 ## light
@@ -121,7 +122,6 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 - Settings > Customize appearance: opened a new screen or dialog
 - Settings > Customize widget colors: opened a new screen or dialog
-- Settings > Language: opened another app (com.android.settings)
 - Settings > Manage calendars: opened a new screen or dialog
 - Settings > Start week on: opened a new screen or dialog
 - Settings > Use 24-hour time format: changed something on the page
