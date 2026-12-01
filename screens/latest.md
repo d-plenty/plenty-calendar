@@ -1,49 +1,15 @@
-# screens: cancelled
+# screens: success
 
-- commit: 35e35cfd7a86e80314f01079ec097d2831bbb152
+- commit: 1d96a61412d2a89690ffac9391bb6ccd1eda1be2
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46758913651
-- time: 2026-12-01T22:24:19Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46759321540
+- time: 2026-12-01T22:34:13Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/build/generated/ksp/fossDebug/kotlin/org/fossify/calendar/interfaces/EventsDao_Impl.kt:3685:23 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:352:22 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:402:39 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:1842:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2030:13 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2180:27 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2242:26 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:196:21 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:216:13 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:968:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:1069:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:91 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:202:9 'fun setupReminderSound(): ActivitySettingsBinding' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:273:13 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:635:45 'var reminderSoundTitle: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:640:37 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:647:25 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:651:42 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:653:25 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:661:16 'var reminderSoundTitle: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:662:16 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1178:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1307:29 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1357:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:24:32 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:64:63 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SnoozeReminderActivity.kt:35:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/TaskActivity.kt:302:21 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetDateConfigureActivity.kt:68:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetListConfigureActivity.kt:106:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetMonthlyConfigureActivity.kt:86:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/DayEventsAdapter.kt:80:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:117:46 Unchecked cast of 'Any' to 'ArrayList<ListItem>'.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:127:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:213:105 Unchecked cast of 'List<ListItem>' to 'List<ListEvent>'.
@@ -117,7 +83,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796163749870.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796163889993.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -127,7 +93,41 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 52s
+BUILD SUCCESSFUL in 2m 57s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+/home/runner/work/plenty-calendar/plenty-calendar/plenty-apps/tools/screens.py:240: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+
+## light
+
+- Settings > Customize appearance: opened a new screen or dialog
+- Settings > Customize appearance > App theme: opened a new screen or dialog
+- Settings > Customize appearance > Background color: opened a new screen or dialog
+- Settings > Customize appearance > Primary color: opened a new screen or dialog
+- Settings > Customize appearance > App icon color: opened a new screen or dialog
+- Settings > Customize appearance > App font: opened a new screen or dialog
+- Settings > Customize widget colors: opened a new screen or dialog
+- Settings > Customize widget colors > 2 Wednesday: **nothing happened**
+- Settings > Customize widget colors > Workout: **nothing happened**
+- Settings > Customize widget colors > Meeting with John: **nothing happened**
+- Settings > Customize widget colors > 3 Thursday: **nothing happened**
+- Settings > Customize widget colors > Library: **nothing happened**
+- Settings > Customize widget colors > Lunch with Mary: **nothing happened**
+- Settings > Customize widget colors > Coffee time: **nothing happened**
+- Settings > Customize widget colors > OK: opened a new screen or dialog
+
+## dark
+
+- Settings > Customize appearance: opened a new screen or dialog
+- Settings > Customize widget colors: opened a new screen or dialog
+- Settings > Language: opened another app (com.android.settings)
+- Settings > Manage calendars: opened a new screen or dialog
+- Settings > Start week on: opened a new screen or dialog
+- Settings > Use 24-hour time format: changed something on the page
+- Settings > Highlight weekends on some views: opened a new screen or dialog
+
+## The icon on the home screen
+
+7 problems
 ```

@@ -2,7 +2,13 @@
 
 ## Problems
 
-None found.
+- Nothing happened after tapping **Settings > Customize widget colors > 2 Wednesday**
+- Nothing happened after tapping **Settings > Customize widget colors > Workout**
+- Nothing happened after tapping **Settings > Customize widget colors > Meeting with John**
+- Nothing happened after tapping **Settings > Customize widget colors > 3 Thursday**
+- Nothing happened after tapping **Settings > Customize widget colors > Library**
+- Nothing happened after tapping **Settings > Customize widget colors > Lunch with Mary**
+- Nothing happened after tapping **Settings > Customize widget colors > Coffee time**
 
 ## light
 
@@ -22,94 +28,120 @@ light: first open 4
 ![light: main screen](shots/005-light-main-screen.png)  
 light: main screen
 
-![light: tab 27 December](shots/006-light-tab-27-december.png)  
-light: tab 27 December
-
-![light: tab 28 December](shots/007-light-tab-28-december.png)  
-light: tab 28 December
-
-![light: tab 29 December](shots/008-light-tab-29-december.png)  
-light: tab 29 December
-
-![light: tab 30 December](shots/009-light-tab-30-december.png)  
-light: tab 30 December
-
-![light: tab 31 December](shots/010-light-tab-31-december.png)  
-light: tab 31 December
-
-![light: tab 1 January](shots/011-light-tab-1-january.png)  
-light: tab 1 January
-
-![light: tab 2 January](shots/012-light-tab-2-january.png)  
-light: tab 2 January
-
-![light: tab 3 January](shots/013-light-tab-3-january.png)  
-light: tab 3 January
-
-![light: tab 4 January](shots/014-light-tab-4-january.png)  
-light: tab 4 January
-
-![light: tab 5 January](shots/015-light-tab-5-january.png)  
-light: tab 5 January
-
-![light: tab 6 January](shots/016-light-tab-6-january.png)  
-light: tab 6 January
-
-![light: tab 7 January](shots/017-light-tab-7-january.png)  
-light: tab 7 January
-
-![light: tab 8 January](shots/018-light-tab-8-january.png)  
-light: tab 8 January
-
-![light: tab 9 January](shots/019-light-tab-9-january.png)  
-light: tab 9 January
-
-![light: tab New Event](shots/020-light-tab-new-event.png)  
-light: tab New Event
-
-![light: settings](shots/021-light-settings.png)  
+![light: settings](shots/006-light-settings.png)  
 light: settings
 
-- Settings > Customize appearance: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Customize appearance](shots/007-settings-customize-appearance.png)  
+Settings > Customize appearance
 
-- Settings > Customize widget colors: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Customize appearance: opened a new screen or dialog
 
-- Settings > Language: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Customize appearance > App theme](shots/008-settings-customize-appearance-app-theme.png)  
+Settings > Customize appearance > App theme
 
-- Settings > Manage calendars: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Customize appearance > App theme: opened a new screen or dialog
 
-- Settings > Start week on: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Customize appearance > Background color](shots/009-settings-customize-appearance-background-color.png)  
+Settings > Customize appearance > Background color
 
-- Settings > Use 24-hour time format: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Customize appearance > Background color: opened a new screen or dialog
+
+![Settings > Customize appearance > Primary color](shots/010-settings-customize-appearance-primary-color.png)  
+Settings > Customize appearance > Primary color
+
+- Settings > Customize appearance > Primary color: opened a new screen or dialog
+
+![Settings > Customize appearance > App icon color](shots/011-settings-customize-appearance-app-icon-color.png)  
+Settings > Customize appearance > App icon color
+
+- Settings > Customize appearance > App icon color: opened a new screen or dialog
+
+![Settings > Customize appearance > App font](shots/012-settings-customize-appearance-app-font.png)  
+Settings > Customize appearance > App font
+
+- Settings > Customize appearance > App font: opened a new screen or dialog
+
+![Settings > Customize widget colors](shots/013-settings-customize-widget-colors.png)  
+Settings > Customize widget colors
+
+- Settings > Customize widget colors: opened a new screen or dialog
+
+- Settings > Customize widget colors > 2 Wednesday: **nothing happened**
+
+- Settings > Customize widget colors > Workout: **nothing happened**
+
+- Settings > Customize widget colors > Meeting with John: **nothing happened**
+
+- Settings > Customize widget colors > 3 Thursday: **nothing happened**
+
+- Settings > Customize widget colors > Library: **nothing happened**
+
+- Settings > Customize widget colors > Lunch with Mary: **nothing happened**
+
+- Settings > Customize widget colors > Coffee time: **nothing happened**
+
+![Settings > Customize widget colors > OK](shots/014-settings-customize-widget-colors-ok.png)  
+Settings > Customize widget colors > OK
+
+- Settings > Customize widget colors > OK: opened a new screen or dialog
 
 
 ## dark
 
 
-![dark: main screen](shots/022-dark-main-screen.png)  
+![dark: first open 1](shots/015-dark-first-open-1.png)  
+dark: first open 1
+
+![dark: first open 2](shots/016-dark-first-open-2.png)  
+dark: first open 2
+
+![dark: first open 3](shots/017-dark-first-open-3.png)  
+dark: first open 3
+
+![dark: first open 4](shots/018-dark-first-open-4.png)  
+dark: first open 4
+
+![dark: main screen](shots/019-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab Let's start](shots/023-dark-tab-let-s-start.png)  
-dark: tab Let's start
-
-![dark: settings](shots/024-dark-settings.png)  
+![dark: settings](shots/020-dark-settings.png)  
 dark: settings
 
-- Settings > Customize appearance: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Customize appearance](shots/021-settings-customize-appearance.png)  
+Settings > Customize appearance
 
-- Settings > Customize widget colors: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Customize appearance: opened a new screen or dialog
 
-- Settings > Language: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Customize widget colors](shots/022-settings-customize-widget-colors.png)  
+Settings > Customize widget colors
 
-- Settings > Manage calendars: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Customize widget colors: opened a new screen or dialog
 
-- Settings > Start week on: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Language: opened another app (com.android.settings)
 
-- Settings > Use 24-hour time format: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Manage calendars](shots/023-settings-manage-calendars.png)  
+Settings > Manage calendars
+
+- Settings > Manage calendars: opened a new screen or dialog
+
+![Settings > Start week on](shots/024-settings-start-week-on.png)  
+Settings > Start week on
+
+- Settings > Start week on: opened a new screen or dialog
+
+- Settings > Use 24-hour time format: changed something on the page
+
+![Settings > Use 24-hour time format (changed)](shots/025-settings-use-24-hour-time-format-changed.png)  
+Settings > Use 24-hour time format (changed)
+
+![Settings > Highlight weekends on some views](shots/026-settings-highlight-weekends-on-some-views.png)  
+Settings > Highlight weekends on some views
+
+- Settings > Highlight weekends on some views: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/025-app-drawer.png)  
+![app drawer](shots/027-app-drawer.png)  
 app drawer
