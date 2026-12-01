@@ -1,19 +1,41 @@
-# screens: success
+# screens: cancelled
 
-- commit: 8342645b5de39787829c2c84f9c0ec791a88d8d0
+- commit: 35e35cfd7a86e80314f01079ec097d2831bbb152
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46755799975
-- time: 2026-12-01T22:12:26Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46758913651
+- time: 2026-12-01T22:24:19Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:659:16 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1175:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1304:29 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1354:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
+> Task :app:compileFossDebugKotlin
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/build/generated/ksp/fossDebug/kotlin/org/fossify/calendar/interfaces/EventsDao_Impl.kt:3685:23 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:352:22 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:402:39 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:1842:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2030:13 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2180:27 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2242:26 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:196:21 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:216:13 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:968:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:1069:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:91 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:202:9 'fun setupReminderSound(): ActivitySettingsBinding' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:273:13 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:635:45 'var reminderSoundTitle: String' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:640:37 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:647:25 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:651:42 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:653:25 'fun updateReminderSound(alarmSound: AlarmSound): Unit' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:661:16 'var reminderSoundTitle: String' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:662:16 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1178:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1307:29 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SettingsActivity.kt:1357:25 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:24:32 'constructor(): Handler' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:64:63 'constructor(): Handler' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SnoozeReminderActivity.kt:35:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
@@ -56,7 +78,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:529:28 'var lastSoundUri: String' is deprecated. Not used on Oreo+ devices.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:540:16 'var lastSoundUri: String' is deprecated. Not used on Oreo+ devices.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:804:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:1095:14 'fun updateTaskCompletion(id: Long, newFlags: Int): Unit' is deprecated. Use Context.updateTaskCompletion() instead unless you know what you are doing.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:1096:14 'fun updateTaskCompletion(id: Long, newFlags: Int): Unit' is deprecated. Use Context.updateTaskCompletion() instead unless you know what you are doing.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/TextView.kt:13:28 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/DayFragment.kt:140:45 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/DayFragment.kt:143:13 'constructor(): Handler' is deprecated. Deprecated in Java.
@@ -95,7 +117,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796162707492.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796163749870.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -105,29 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 21s
+BUILD SUCCESSFUL in 1m 52s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-
-## light
-
-- Settings > Customize appearance: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Customize widget colors: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Language: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Manage calendars: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Start week on: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Use 24-hour time format: opened another app (com.google.android.apps.nexuslauncher)
-
-## dark
-
-- Settings > Customize appearance: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Customize widget colors: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Language: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Manage calendars: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Start week on: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Use 24-hour time format: opened another app (com.google.android.apps.nexuslauncher)
-
-## The icon on the home screen
-
-0 problems
 ```
