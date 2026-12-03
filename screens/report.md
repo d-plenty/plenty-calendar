@@ -1,4 +1,4 @@
-# Screen check: family.plenty.calendar.debug
+# Screen check: org.plentysoftware.calendar.debug
 
 ## Problems
 
