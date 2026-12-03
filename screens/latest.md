@@ -1,52 +1,15 @@
 # screens: success
 
-- commit: 9e4c1f84642ba5f62a9e4efe1c76e5b03d8dbbfc
+- commit: 136f2bd53bb373934ef503b71d6ec9dff28f1204
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47061330783
-- time: 2026-12-03T08:06:12Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47063841708
+- time: 2026-12-03T08:20:45Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:402:39 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:1860:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2048:13 'fun startActivityForResult(p0: Intent, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2198:27 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/EventActivity.kt:2260:26 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:202:21 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:222:13 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:1034:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/MainActivity.kt:1135:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SelectTimeZoneActivity.kt:80:91 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:24:32 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SimpleActivity.kt:64:63 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/SnoozeReminderActivity.kt:35:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/TaskActivity.kt:302:21 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetDateConfigureActivity.kt:68:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetListConfigureActivity.kt:106:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/activities/WidgetMonthlyConfigureActivity.kt:86:37 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/DayEventsAdapter.kt:80:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:117:46 Unchecked cast of 'Any' to 'ArrayList<ListItem>'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:127:23 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:213:105 Unchecked cast of 'List<ListItem>' to 'List<ListEvent>'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/EventListAdapter.kt:214:58 Cast is redundant.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/FilterCalendarAdapter.kt:76:51 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/ManageCalendarsAdapter.kt:153:28 Unchecked cast of 'List<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyDayPagerAdapter.kt:14:5 'constructor(p0: FragmentManager): FragmentStatePagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyDayPagerAdapter.kt:14:5 'class FragmentStatePagerAdapter : PagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyMonthDayPagerAdapter.kt:13:130 'constructor(p0: FragmentManager): FragmentStatePagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyMonthDayPagerAdapter.kt:13:130 'class FragmentStatePagerAdapter : PagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyMonthPagerAdapter.kt:13:127 'constructor(p0: FragmentManager): FragmentStatePagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyMonthPagerAdapter.kt:13:127 'class FragmentStatePagerAdapter : PagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyWeekPagerAdapter.kt:14:5 'constructor(p0: FragmentManager): FragmentStatePagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyWeekPagerAdapter.kt:14:5 'class FragmentStatePagerAdapter : PagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyYearPagerAdapter.kt:13:115 'constructor(p0: FragmentManager): FragmentStatePagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/MyYearPagerAdapter.kt:13:115 'class FragmentStatePagerAdapter : PagerAdapter' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/QuickFilterCalendarAdapter.kt:144:51 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/adapters/SelectTimeZoneAdapter.kt:28:42 Unchecked cast of 'Any' to 'ArrayList<MyTimeZone>'.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:93:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:104:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:112:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
@@ -102,7 +65,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796284313607.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796285325289.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -112,20 +75,57 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 45s
+BUILD SUCCESSFUL in 3m 2s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
 ## light
 
 - Settings > Calendar links, None yet: opened a new screen or dialog
+- Settings > Sharing calendars: opened a new screen or dialog
+- Settings > New events and lists: opened a new screen or dialog
+- Settings > Views: opened a new screen or dialog
+- Settings > Reminders: opened a new screen or dialog
+- Settings > Widgets: opened a new screen or dialog
+- Settings > Set as default: opened a new screen or dialog
+- Settings > About Set as default: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Phone calendars, Off: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
+- Settings > About Recycle bin: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Advanced: opened a new screen or dialog
+- Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen or dialog
 
 ## dark
 
 - Settings > Calendar links, None yet: opened a new screen or dialog
 - Settings > Sharing calendars: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
-- Settings > Calendar for new events, Last used one: opened a new screen or dialog
+- Settings > Views: opened a new screen or dialog
+- Settings > Reminders: opened a new screen or dialog
+- Settings > Widgets: opened a new screen or dialog
+- Settings > Set as default: opened a new screen or dialog
+- Settings > About Set as default: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Phone calendars, Off: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
+- Settings > About Recycle bin: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Advanced: opened a new screen or dialog
+- Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen or dialog
 
 ## The icon on the home screen
 
