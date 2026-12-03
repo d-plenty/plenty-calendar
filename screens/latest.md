@@ -1,25 +1,15 @@
-# screens: cancelled
+# screens: success
 
-- commit: 737eef60e7023ea655c5c77179f71f5e7efe24a6
+- commit: 564e880b01fc7f5e7f11826eee71e9c542cbbcb3
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47023206191
-- time: 2026-12-03T02:58:09Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47023936464
+- time: 2026-12-03T03:03:42Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
-
-> Task :plenty-apps:commons:compileDebugJavaWithJavac
-> Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :app:mergeLibDexFossDebug
-
-> Task :app:kspFossDebugKotlin
 w: [ksp] /home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/models/Task.kt:20: task_id column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
 
 > Task :app:compileFossDebugKotlin
@@ -117,7 +107,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796266396801.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796266735540.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -127,7 +117,17 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 19s
+BUILD SUCCESSFUL in 1m 44s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+
+## light
+
+
+## dark
+
+
+## The icon on the home screen
+
+1 problems
 ```

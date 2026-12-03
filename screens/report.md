@@ -2,7 +2,34 @@
 
 ## Problems
 
-None found.
+- CRASH on the main screens (dark)
+```
+ AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Cannot access database on the main thread since it may potentially lock the UI for a long period of time.
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at androidx.room.RoomDatabase.assertNotMainThread(RoomDatabase.android.kt:592)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at androidx.room.util.DBUtil__DBUtil_androidKt.performBlocking(DBUtil.android.kt:68)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at androidx.room.util.DBUtil.performBlocking(Unknown Source:1)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at org.fossify.calendar.interfaces.CalendarsDao_Impl.getCalendars(CalendarsDao_Impl.kt:78)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at org.fossify.calendar.helpers.EventsHelper.getCalendarsSync(EventsHelper.kt:62)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.calendar.HouseholdCalendars.sharedCount(HouseholdCalendars.kt:90)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.calendar.CalendarSettingsActivity.main$lambda$1(CalendarSettingsActivity.kt:130)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.calendar.CalendarSettingsActivity$$ExternalSyntheticLambda44.invoke(D8$$SyntheticClass:0)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.settings.PlentySettingsScreen.row(PlentySettingsScreen.kt:336)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.settings.PlentySettingsScreen.card(PlentySettingsScreen.kt:270)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.settings.PlentySettingsScreen.draw(PlentySettingsScreen.kt:104)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.settings.PlentySettingsScreen.onResume(PlentySettingsScreen.kt:82)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at family.plenty.calendar.CalendarSettingsActivity.onResume(CalendarSettingsActivity.kt:68)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnResume(Instrumentation.java:1603)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at android.app.Activity.performResume(Activity.java:8743)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4952)
+12-03 03:02:38.722  3241  3241 E AndroidRuntime: 	... 13 more
+
+```
 
 ## light
 
@@ -25,235 +52,31 @@ light: main screen
 ![light: settings](shots/006-light-settings.png)  
 light: settings
 
-![Settings > Calendar links, None yet](shots/007-settings-calendar-links-none-yet.png)  
-Settings > Calendar links, None yet
-
-- Settings > Calendar links, None yet: opened a new screen or dialog
-
-![Settings > Household calendars](shots/008-settings-household-calendars.png)  
-Settings > Household calendars
-
-- Settings > Household calendars: opened a new screen or dialog
-
-![Settings > New events and lists](shots/009-settings-new-events-and-lists.png)  
-Settings > New events and lists
-
-- Settings > New events and lists: opened a new screen or dialog
-
-![Settings > Views](shots/010-settings-views.png)  
-Settings > Views
-
-- Settings > Views: opened a new screen or dialog
-
-![Settings > Reminders](shots/011-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Widgets](shots/012-settings-widgets.png)  
-Settings > Widgets
-
-- Settings > Widgets: opened a new screen or dialog
-
-![Settings > Set as default](shots/013-settings-set-as-default.png)  
-Settings > Set as default
-
-- Settings > Set as default: opened a new screen or dialog
-
-![Settings > About Set as default](shots/014-settings-about-set-as-default.png)  
-Settings > About Set as default
-
-- Settings > About Set as default: opened a new screen or dialog
-
-![Settings > Make it yours](shots/015-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/016-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/017-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/018-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Accounts and sync](shots/019-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
-
-- Settings > Accounts and sync: opened a new screen or dialog
-
-![Settings > Phone calendars, Off](shots/020-settings-phone-calendars-off.png)  
-Settings > Phone calendars, Off
-
-- Settings > Phone calendars, Off: opened a new screen or dialog
-
-![Settings > Your data](shots/021-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/022-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen or dialog
-
-![Settings > About Recycle bin](shots/023-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/024-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/025-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/026-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
-
 
 ## dark
 
 
-![dark: first open 1](shots/027-dark-first-open-1.png)  
+![dark: first open 1](shots/007-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/028-dark-first-open-2.png)  
+![dark: first open 2](shots/008-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/029-dark-first-open-3.png)  
+![dark: first open 3](shots/009-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/030-dark-first-open-4.png)  
+![dark: first open 4](shots/010-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/031-dark-main-screen.png)  
+![dark: main screen](shots/011-dark-main-screen.png)  
 dark: main screen
 
-![dark: settings](shots/032-dark-settings.png)  
+![dark: settings](shots/012-dark-settings.png)  
 dark: settings
-
-![Settings > Calendar links, None yet](shots/033-settings-calendar-links-none-yet.png)  
-Settings > Calendar links, None yet
-
-- Settings > Calendar links, None yet: opened a new screen or dialog
-
-![Settings > Household calendars](shots/034-settings-household-calendars.png)  
-Settings > Household calendars
-
-- Settings > Household calendars: opened a new screen or dialog
-
-![Settings > New events and lists](shots/035-settings-new-events-and-lists.png)  
-Settings > New events and lists
-
-- Settings > New events and lists: opened a new screen or dialog
-
-![Settings > Views](shots/036-settings-views.png)  
-Settings > Views
-
-- Settings > Views: opened a new screen or dialog
-
-![Settings > Reminders](shots/037-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Widgets](shots/038-settings-widgets.png)  
-Settings > Widgets
-
-- Settings > Widgets: opened a new screen or dialog
-
-![Settings > Set as default](shots/039-settings-set-as-default.png)  
-Settings > Set as default
-
-- Settings > Set as default: opened a new screen or dialog
-
-![Settings > About Set as default](shots/040-settings-about-set-as-default.png)  
-Settings > About Set as default
-
-- Settings > About Set as default: opened a new screen or dialog
-
-![Settings > Make it yours](shots/041-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/042-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/043-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/044-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Accounts and sync](shots/045-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
-
-- Settings > Accounts and sync: opened a new screen or dialog
-
-![Settings > Phone calendars, Off](shots/046-settings-phone-calendars-off.png)  
-Settings > Phone calendars, Off
-
-- Settings > Phone calendars, Off: opened a new screen or dialog
-
-![Settings > Your data](shots/047-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/048-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen or dialog
-
-![Settings > About Recycle bin](shots/049-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/050-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/051-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/052-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/053-app-drawer.png)  
+![app drawer](shots/013-app-drawer.png)  
 app drawer
