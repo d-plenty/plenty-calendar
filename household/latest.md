@@ -2,8 +2,8 @@
 
 - commit: 4a5620b345d96d0c230c7818bfaf6daf1870043e
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47086619541
-- time: 2026-12-03T10:38:29Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47089770622
+- time: 2026-12-03T11:00:54Z
 
 ## Errors
 ```
@@ -91,7 +91,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796293855640.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796294972009.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -101,7 +101,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 59s
+BUILD SUCCESSFUL in 2m 37s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
