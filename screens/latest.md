@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 136f2bd53bb373934ef503b71d6ec9dff28f1204
+- commit: b815a8a2f9f20624d5768b23edf379bd8c7dfacc
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47063841708
-- time: 2026-12-03T08:20:45Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47066172766
+- time: 2026-12-03T08:40:56Z
 
 ## Errors
 ```
@@ -65,7 +65,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796285325289.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796286290225.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -75,7 +75,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 2s
+BUILD SUCCESSFUL in 2m 35s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -100,7 +100,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: **nothing happened**
 - Settings > About: opened a new screen or dialog
 
 ## dark
@@ -115,7 +115,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Language and region: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Accounts and sync: opened a new screen or dialog
 - Settings > Phone calendars, Off: opened a new screen or dialog
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## The icon on the home screen
 
-0 problems
+1 problems
 ```
