@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 4a97001a09752af0f7663201d6379588377b7c4c
+- commit: 3960883ce2686f211e38d7e1592487dafc1b5217
 - ref: main
-- run: https://github.com/d-plenty/plenty-calendar/actions/runs/46987988627
-- time: 2026-12-02T22:56:29Z
+- run: https://github.com/d-plenty/plenty-calendar/actions/runs/47010741553
+- time: 2026-12-03T01:32:45Z
 
 ## Errors
 ```
@@ -65,7 +65,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796251521395.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796260860790.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -75,7 +75,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 12s
+BUILD SUCCESSFUL in 2m 56s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -91,7 +91,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Language and region: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Accounts and sync: opened a new screen or dialog
 - Settings > Phone calendars, Off: opened a new screen or dialog
