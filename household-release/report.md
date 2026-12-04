@@ -2,8 +2,9 @@
 
 ## Problems
 
-- Reinstall: 2 devices for this app are on the server
-- Leave and join again: no Plenty Connect page in Settings
+None found.
+Screen: normal, 1080x2400
+
 
 ## Plenty Connect app first
 
@@ -199,7 +200,7 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_58Joqnzd.", "removed", null], ["Work phone", "dev_g8xLJtJI.", "on", null], ["Google sdk_gphone64_x86_64", "dev_-7vSjjx4.", "on", null]], "records": {"calendars": {"dev_-7vSjjx4.": 2, "dev_g8xLJtJI.": 1}, "events": {"dev_-7vSjjx4.": 1, "dev_g8xLJtJI.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_okDb3Ned.": 2}, "events": {"dev_G7uAau31.": 1, "dev_okDb3Ned.": 1}}}
 
 ![reinstalled: first open 1](shots/044-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -216,10 +217,18 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/048-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_58Joqnzd.", "removed", null], ["Work phone", "dev_g8xLJtJI.", "on", null], ["Google sdk_gphone64_x86_64", "dev_-7vSjjx4.", "removed", "dev_xPZrS0TMutGI"], ["Google sdk_gphone64_x86_64", "dev_xPZrS0TM.", "on", null]], "records": {"calendars": {"dev_g8xLJtJI.": 1, "dev_xPZrS0TM.": 2}, "events": {"dev_g8xLJtJI.": 1, "dev_xPZrS0TM.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "removed", "dev_cqk346TCTo2x"], ["Google sdk_gphone64_x86_64", "dev_cqk346TC.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 2}, "events": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 1}}}
 
 ![reinstalled: main screen](shots/049-reinstalled-main-screen.png)  
 reinstalled: main screen
+
+![Plenty Connect page](shots/050-plenty-connect-page.png)  
+Plenty Connect page
+
+![left Plenty Connect](shots/051-left-plenty-connect.png)  
+left Plenty Connect
+
+- left and joined again: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "removed", "dev_cqk346TCTo2x"], ["Google sdk_gphone64_x86_64", "dev_cqk346TC.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 2}, "events": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -229,9 +238,12 @@ reinstalled: main screen
   Groceries list, a Wi-Fi note (view only), Aunty May (a family contact), a library card in Wallet.
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
+- Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
+- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.0 on port 8787, data in /tmp/household-rTteFV
+Plenty Connect 0.12.0 on port 8787, data in /tmp/household-JU7ZSn
 ```
