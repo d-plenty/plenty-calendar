@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 0e9848a84763e291c8b9e69facdf474966336503
+- commit: 1719f728c432fcdd81701bed4fdc8ad3bb0a35c8
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47278513592
-- time: 2026-12-04T06:27:32Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47282707779
+- time: 2026-12-04T07:02:07Z
 
 ## Errors
 ```
@@ -58,8 +58,8 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -76,7 +76,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796364606661.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796366662921.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -86,7 +86,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 54s
+BUILD SUCCESSFUL in 3m 42s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_okDb3Ned.": 2}, "events": {"dev_G7uAau31.": 1, "dev_okDb3Ned.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "removed", "dev_cqk346TCTo2x"], ["Google sdk_gphone64_x86_64", "dev_cqk346TC.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 2}, "events": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_PMq3iPpq.", "removed", null], ["Work phone", "dev_G7uAau31.", "on", null], ["Google sdk_gphone64_x86_64", "dev_okDb3Ned.", "removed", "dev_cqk346TCTo2x"], ["Google sdk_gphone64_x86_64", "dev_cqk346TC.", "on", null]], "records": {"calendars": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 2}, "events": {"dev_G7uAau31.": 1, "dev_cqk346TC.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_SkDkVSOG.", "removed", null], ["Work phone", "dev_jv9z6_he.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pvwXr2PY.", "on", null]], "records": {"calendars": {"dev_jv9z6_he.": 1, "dev_pvwXr2PY.": 2}, "events": {"dev_jv9z6_he.": 1, "dev_pvwXr2PY.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_SkDkVSOG.", "removed", null], ["Work phone", "dev_jv9z6_he.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pvwXr2PY.", "removed", "dev_1YlVze46bhz0"], ["Google sdk_gphone64_x86_64", "dev_1YlVze46.", "on", null]], "records": {"calendars": {"dev_1YlVze46.": 2, "dev_jv9z6_he.": 1}, "events": {"dev_1YlVze46.": 1, "dev_jv9z6_he.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_SkDkVSOG.", "removed", null], ["Work phone", "dev_jv9z6_he.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pvwXr2PY.", "removed", "dev_1YlVze46bhz0"], ["Google sdk_gphone64_x86_64", "dev_1YlVze46.", "on", null]], "records": {"calendars": {"dev_1YlVze46.": 2, "dev_jv9z6_he.": 1}, "events": {"dev_1YlVze46.": 1, "dev_jv9z6_he.": 1}}}
 0 problems
 ```
