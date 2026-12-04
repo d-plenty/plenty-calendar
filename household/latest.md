@@ -1,15 +1,24 @@
 # household: success
 
-- commit: 06615bb4b7de5dce469c77bba0cbf7ed59d8538c
+- commit: 3d73e7a7afa26a9429f313bf662ba0e07ed579a0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47229829296
-- time: 2026-12-04T00:18:46Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47235694506
+- time: 2026-12-04T01:16:46Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -63,13 +72,13 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
-> Task :app:mergeLibDexFossDebug
 > Task :app:dexBuilderFossDebug
 > Task :app:mergeProjectDexFossDebug
+> Task :app:mergeLibDexFossDebug
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796341586397.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796345686766.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -79,11 +88,9 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 50s
+BUILD SUCCESSFUL in 1m 19s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
 
 ## Plenty Connect app first
 
@@ -100,15 +107,8 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Set as default: opened a new screen or dialog
 - Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
-- Settings > Light or dark, Follow phone: opened a new screen or dialog
-- Settings > About Light or dark: opened a new screen or dialog
-- Settings > Style, Plenty: opened a new screen or dialog
-- Settings > About Style: opened a new screen or dialog
-- Settings > True black in dark mode: changed something on the page
-- Settings > About True black in dark mode: opened a new screen or dialog
-- Settings > Home Assistant colour, Teal #18BCF2: opened a new screen or dialog
-- Settings > Colour Teal #18BCF2: opened a new screen or dialog
-- Settings > OK: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
 - Settings > Reminders: opened a new screen or dialog
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
@@ -116,10 +116,10 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Accounts and sync: opened a new screen or dialog
 - Settings > Phone calendars, Off: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
-- Settings > Export everything: opened a new screen or dialog
-- Settings > Export everything > Password: **nothing happened**
-- Settings > Export everything > The password again: **nothing happened**
-- Settings > Export everything > No password: opened another app (com.google.android.documentsui)
+- Settings > Back up events automatically: opened a new screen or dialog
+- Settings > About Back up events automatically: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
+- Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
@@ -127,7 +127,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_VoalHjXK.", "removed", null], ["Work phone", "dev_i9ufJ3qB.", "on", null], ["Google sdk_gphone64_x86_64", "dev_13l-hrbM.", "on", null]], "records": {"calendars": {"dev_13l-hrbM.": 2, "dev_i9ufJ3qB.": 1}, "events": {"dev_13l-hrbM.": 1, "dev_i9ufJ3qB.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_VoalHjXK.", "removed", null], ["Work phone", "dev_i9ufJ3qB.", "on", null], ["Google sdk_gphone64_x86_64", "dev_13l-hrbM.", "removed", "dev_LpU1bAKhyw2Q"], ["Google sdk_gphone64_x86_64", "dev_LpU1bAKh.", "on", null]], "records": {"calendars": {"dev_LpU1bAKh.": 2, "dev_i9ufJ3qB.": 1}, "events": {"dev_LpU1bAKh.": 1, "dev_i9ufJ3qB.": 1}}}
-4 problems
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "on", null]], "records": {"calendars": {"dev_L6Ftd9ek.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_L6Ftd9ek.": 1, "dev_ljY4ID5J.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "removed", "dev_WTse4YmF7TkX"], ["Google sdk_gphone64_x86_64", "dev_WTse4YmF.", "on", null]], "records": {"calendars": {"dev_WTse4YmF.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_WTse4YmF.": 1, "dev_ljY4ID5J.": 1}}}
+2 problems
 ```
