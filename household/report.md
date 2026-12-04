@@ -2,8 +2,9 @@
 
 ## Problems
 
-- Reinstall: 2 devices for this app are on the server
-- Leave and join again: no Plenty Connect page in Settings
+None found.
+Screen: normal, 1080x2400
+
 
 ## Plenty Connect app first
 
@@ -46,145 +47,151 @@ light: main screen: 29 November > Calendars (changed)
 ![light: main screen: 29 November > Settings](shots/010-light-main-screen-29-november-settings.png)  
 light: main screen: 29 November > Settings
 
-![light: tab New event](shots/011-light-tab-new-event.png)  
-light: tab New event
+![light: main screen: 29 November > More (changed)](shots/011-light-main-screen-29-november-more-changed.png)  
+light: main screen: 29 November > More (changed)
 
-![light: top bar Calendars](shots/012-light-top-bar-calendars.png)  
+![light: main screen: 29 November > Week (changed)](shots/012-light-main-screen-29-november-week-changed.png)  
+light: main screen: 29 November > Week (changed)
+
+![light: top bar Calendars](shots/013-light-top-bar-calendars.png)  
 light: top bar Calendars
 
-![light: top bar More](shots/013-light-top-bar-more.png)  
+![light: top bar More](shots/014-light-top-bar-more.png)  
 light: top bar More
 
-![light: top bar Week](shots/014-light-top-bar-week.png)  
+![light: top bar Month](shots/015-light-top-bar-month.png)  
+light: top bar Month
+
+![light: top bar Week](shots/016-light-top-bar-week.png)  
 light: top bar Week
 
-![light: top bar Day](shots/015-light-top-bar-day.png)  
+![light: top bar Day](shots/017-light-top-bar-day.png)  
 light: top bar Day
 
-![light: top bar Agenda](shots/016-light-top-bar-agenda.png)  
+![light: top bar Agenda](shots/018-light-top-bar-agenda.png)  
 light: top bar Agenda
 
-![light: top bar Year](shots/017-light-top-bar-year.png)  
+![light: top bar Year](shots/019-light-top-bar-year.png)  
 light: top bar Year
 
-![light: settings](shots/018-light-settings.png)  
+![light: settings](shots/020-light-settings.png)  
 light: settings
 
-![Settings > Calendar links, 1 link](shots/019-settings-calendar-links-1-link.png)  
+![Settings > Calendar links, 1 link](shots/021-settings-calendar-links-1-link.png)  
 Settings > Calendar links, 1 link
 
 - Settings > Calendar links, 1 link: opened a new screen or dialog
 
-![Settings > Sharing calendars](shots/020-settings-sharing-calendars.png)  
+![Settings > Sharing calendars](shots/022-settings-sharing-calendars.png)  
 Settings > Sharing calendars
 
 - Settings > Sharing calendars: opened a new screen or dialog
 
-![Settings > New events and lists](shots/021-settings-new-events-and-lists.png)  
+![Settings > New events and lists](shots/023-settings-new-events-and-lists.png)  
 Settings > New events and lists
 
 - Settings > New events and lists: opened a new screen or dialog
 
-![Settings > Views](shots/022-settings-views.png)  
+![Settings > Views](shots/024-settings-views.png)  
 Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Widgets](shots/023-settings-widgets.png)  
+![Settings > Widgets](shots/025-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/024-settings-set-as-default.png)  
+![Settings > Set as default](shots/026-settings-set-as-default.png)  
 Settings > Set as default
 
 - Settings > Set as default: opened a new screen or dialog
 
-![Settings > About Set as default](shots/025-settings-about-set-as-default.png)  
+![Settings > About Set as default](shots/027-settings-about-set-as-default.png)  
 Settings > About Set as default
 
 - Settings > About Set as default: opened a new screen or dialog
 
-![Settings > Make it yours](shots/026-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/028-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/027-settings-accessibility.png)  
+![Settings > Accessibility](shots/029-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/028-settings-language-and-region.png)  
+![Settings > Language and region](shots/030-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders](shots/029-settings-reminders.png)  
+![Settings > Reminders](shots/031-settings-reminders.png)  
 Settings > Reminders
 
 - Settings > Reminders: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/030-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/032-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/031-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/033-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/032-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/034-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Phone calendars, Off](shots/033-settings-phone-calendars-off.png)  
+![Settings > Phone calendars, Off](shots/035-settings-phone-calendars-off.png)  
 Settings > Phone calendars, Off
 
 - Settings > Phone calendars, Off: opened a new screen or dialog
 
-![Settings > Your data](shots/034-settings-your-data.png)  
+![Settings > Your data](shots/036-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Back up events automatically](shots/035-settings-back-up-events-automatically.png)  
+![Settings > Back up events automatically](shots/037-settings-back-up-events-automatically.png)  
 Settings > Back up events automatically
 
 - Settings > Back up events automatically: opened a new screen or dialog
 
-![Settings > About Back up events automatically](shots/036-settings-about-back-up-events-automatically.png)  
+![Settings > About Back up events automatically](shots/038-settings-about-back-up-events-automatically.png)  
 Settings > About Back up events automatically
 
 - Settings > About Back up events automatically: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/037-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/039-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/038-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/040-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/039-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/041-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/040-settings-advanced.png)  
+![Settings > Advanced](shots/042-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/041-settings-about.png)  
+![Settings > About](shots/043-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -193,27 +200,35 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "on", null]], "records": {"calendars": {"dev_L6Ftd9ek.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_L6Ftd9ek.": 1, "dev_ljY4ID5J.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_l1HAYtbH.": 2}, "events": {"dev_C_X794K2.": 1, "dev_l1HAYtbH.": 1}}}
 
-![reinstalled: first open 1](shots/042-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/044-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/043-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/045-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/044-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/046-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/045-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/047-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/046-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/048-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "removed", "dev_WTse4YmF7TkX"], ["Google sdk_gphone64_x86_64", "dev_WTse4YmF.", "on", null]], "records": {"calendars": {"dev_WTse4YmF.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_WTse4YmF.": 1, "dev_ljY4ID5J.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "removed", "dev_VXUmIcN48k09"], ["Google sdk_gphone64_x86_64", "dev_VXUmIcN4.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 2}, "events": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 1}}}
 
-![reinstalled: main screen](shots/047-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/049-reinstalled-main-screen.png)  
 reinstalled: main screen
+
+![Plenty Connect page](shots/050-plenty-connect-page.png)  
+Plenty Connect page
+
+![left Plenty Connect](shots/051-left-plenty-connect.png)  
+left Plenty Connect
+
+- left and joined again: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "removed", "dev_VXUmIcN48k09"], ["Google sdk_gphone64_x86_64", "dev_VXUmIcN4.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 2}, "events": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -223,9 +238,12 @@ reinstalled: main screen
   Groceries list, a Wi-Fi note (view only), Aunty May (a family contact), a library card in Wallet.
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
+- Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
+- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.1 on port 8787, data in /tmp/household-itSiDw
+Plenty Connect 0.12.0 on port 8787, data in /tmp/household-tLspih
 ```

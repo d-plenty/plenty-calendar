@@ -1,19 +1,15 @@
 # household: success
 
-- commit: 3d73e7a7afa26a9429f313bf662ba0e07ed579a0
+- commit: 0e9848a84763e291c8b9e69facdf474966336503
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47235694506
-- time: 2026-12-04T01:16:46Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47278513592
+- time: 2026-12-04T06:22:48Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
@@ -56,10 +52,12 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:328:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:335:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:345:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
@@ -78,7 +76,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796345686766.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796364458556.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -88,9 +86,10 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 19s
+BUILD SUCCESSFUL in 1m 46s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+Screen: normal, 1080x2400
 
 ## Plenty Connect app first
 
@@ -127,7 +126,8 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "on", null]], "records": {"calendars": {"dev_L6Ftd9ek.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_L6Ftd9ek.": 1, "dev_ljY4ID5J.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_aF3Hwgsg.", "removed", null], ["Work phone", "dev_ljY4ID5J.", "on", null], ["Google sdk_gphone64_x86_64", "dev_L6Ftd9ek.", "removed", "dev_WTse4YmF7TkX"], ["Google sdk_gphone64_x86_64", "dev_WTse4YmF.", "on", null]], "records": {"calendars": {"dev_WTse4YmF.": 2, "dev_ljY4ID5J.": 1}, "events": {"dev_WTse4YmF.": 1, "dev_ljY4ID5J.": 1}}}
-2 problems
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_l1HAYtbH.": 2}, "events": {"dev_C_X794K2.": 1, "dev_l1HAYtbH.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "removed", "dev_VXUmIcN48k09"], ["Google sdk_gphone64_x86_64", "dev_VXUmIcN4.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 2}, "events": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_AJh5Iam-.", "removed", null], ["Work phone", "dev_C_X794K2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_l1HAYtbH.", "removed", "dev_VXUmIcN48k09"], ["Google sdk_gphone64_x86_64", "dev_VXUmIcN4.", "on", null]], "records": {"calendars": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 2}, "events": {"dev_C_X794K2.": 1, "dev_VXUmIcN4.": 1}}}
+0 problems
 ```
