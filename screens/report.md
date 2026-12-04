@@ -3,6 +3,8 @@
 ## Problems
 
 None found.
+Screen: normal, 1080x2400
+
 
 ## light
 
@@ -189,70 +191,70 @@ Settings > About
 - Settings > About: opened a new screen or dialog
 
 
-## dark
+## dark (true black)
 
 
-![dark: first open 1](shots/044-dark-first-open-1.png)  
-dark: first open 1
+![dark (true black): first open 1](shots/044-dark-true-black-first-open-1.png)  
+dark (true black): first open 1
 
-![dark: first open 2](shots/045-dark-first-open-2.png)  
-dark: first open 2
+![dark (true black): first open 2](shots/045-dark-true-black-first-open-2.png)  
+dark (true black): first open 2
 
-![dark: first open 3](shots/046-dark-first-open-3.png)  
-dark: first open 3
+![dark (true black): first open 3](shots/046-dark-true-black-first-open-3.png)  
+dark (true black): first open 3
 
-![dark: first open 4](shots/047-dark-first-open-4.png)  
-dark: first open 4
+![dark (true black): first open 4](shots/047-dark-true-black-first-open-4.png)  
+dark (true black): first open 4
 
-![dark: first open 5](shots/048-dark-first-open-5.png)  
-dark: first open 5
+![dark (true black): first open 5](shots/048-dark-true-black-first-open-5.png)  
+dark (true black): first open 5
 
-![dark: main screen](shots/049-dark-main-screen.png)  
-dark: main screen
+![dark (true black): main screen](shots/049-dark-true-black-main-screen.png)  
+dark (true black): main screen
 
-![dark: main screen: 29 November](shots/050-dark-main-screen-29-november.png)  
-dark: main screen: 29 November
+![dark (true black): main screen: 29 November](shots/050-dark-true-black-main-screen-29-november.png)  
+dark (true black): main screen: 29 November
 
-- dark: main screen: opened 29 November
+- dark (true black): main screen: opened 29 November
 
-![dark: main screen: 29 November > Go to today (changed)](shots/051-dark-main-screen-29-november-go-to-today-changed.png)  
-dark: main screen: 29 November > Go to today (changed)
+![dark (true black): main screen: 29 November > Go to today (changed)](shots/051-dark-true-black-main-screen-29-november-go-to-today-changed.png)  
+dark (true black): main screen: 29 November > Go to today (changed)
 
-![dark: main screen: 29 November > Calendars (changed)](shots/052-dark-main-screen-29-november-calendars-changed.png)  
-dark: main screen: 29 November > Calendars (changed)
+![dark (true black): main screen: 29 November > Calendars (changed)](shots/052-dark-true-black-main-screen-29-november-calendars-changed.png)  
+dark (true black): main screen: 29 November > Calendars (changed)
 
-![dark: main screen: 29 November > Settings](shots/053-dark-main-screen-29-november-settings.png)  
-dark: main screen: 29 November > Settings
+![dark (true black): main screen: 29 November > Settings](shots/053-dark-true-black-main-screen-29-november-settings.png)  
+dark (true black): main screen: 29 November > Settings
 
-![dark: main screen: 29 November > More (changed)](shots/054-dark-main-screen-29-november-more-changed.png)  
-dark: main screen: 29 November > More (changed)
+![dark (true black): main screen: 29 November > More (changed)](shots/054-dark-true-black-main-screen-29-november-more-changed.png)  
+dark (true black): main screen: 29 November > More (changed)
 
-![dark: main screen: 29 November > Week (changed)](shots/055-dark-main-screen-29-november-week-changed.png)  
-dark: main screen: 29 November > Week (changed)
+![dark (true black): main screen: 29 November > Week (changed)](shots/055-dark-true-black-main-screen-29-november-week-changed.png)  
+dark (true black): main screen: 29 November > Week (changed)
 
-![dark: top bar Calendars](shots/056-dark-top-bar-calendars.png)  
-dark: top bar Calendars
+![dark (true black): top bar Calendars](shots/056-dark-true-black-top-bar-calendars.png)  
+dark (true black): top bar Calendars
 
-![dark: top bar More](shots/057-dark-top-bar-more.png)  
-dark: top bar More
+![dark (true black): top bar More](shots/057-dark-true-black-top-bar-more.png)  
+dark (true black): top bar More
 
-![dark: top bar Month](shots/058-dark-top-bar-month.png)  
-dark: top bar Month
+![dark (true black): top bar Month](shots/058-dark-true-black-top-bar-month.png)  
+dark (true black): top bar Month
 
-![dark: top bar Week](shots/059-dark-top-bar-week.png)  
-dark: top bar Week
+![dark (true black): top bar Week](shots/059-dark-true-black-top-bar-week.png)  
+dark (true black): top bar Week
 
-![dark: top bar Day](shots/060-dark-top-bar-day.png)  
-dark: top bar Day
+![dark (true black): top bar Day](shots/060-dark-true-black-top-bar-day.png)  
+dark (true black): top bar Day
 
-![dark: top bar Agenda](shots/061-dark-top-bar-agenda.png)  
-dark: top bar Agenda
+![dark (true black): top bar Agenda](shots/061-dark-true-black-top-bar-agenda.png)  
+dark (true black): top bar Agenda
 
-![dark: top bar Year](shots/062-dark-top-bar-year.png)  
-dark: top bar Year
+![dark (true black): top bar Year](shots/062-dark-true-black-top-bar-year.png)  
+dark (true black): top bar Year
 
-![dark: settings](shots/063-dark-settings.png)  
-dark: settings
+![dark (true black): settings](shots/063-dark-true-black-settings.png)  
+dark (true black): settings
 
 ![Settings > Calendar links, None yet](shots/064-settings-calendar-links-none-yet.png)  
 Settings > Calendar links, None yet

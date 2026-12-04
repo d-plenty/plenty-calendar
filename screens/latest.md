@@ -1,16 +1,15 @@
 # screens: success
 
-- commit: 3d73e7a7afa26a9429f313bf662ba0e07ed579a0
+- commit: 0e9848a84763e291c8b9e69facdf474966336503
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47235693987
-- time: 2026-12-04T00:44:47Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47278513583
+- time: 2026-12-04T06:27:09Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/dialogs/DateTimePatternInfoDialog.kt:14:75 Lambda expression is never invoked. To create a scoped block, use 'run { ... }'.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:173:11 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:520:27 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:529:28 'var lastSoundUri: String' is deprecated. Not used on Oreo+ devices.
@@ -55,7 +54,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796344012536.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796364314551.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -65,9 +64,10 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 14s
+BUILD SUCCESSFUL in 2m 5s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+Screen: normal, 1080x2400
 
 ## light
 
@@ -98,9 +98,9 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
 
-## dark
+## dark (true black)
 
-- dark: main screen: opened 29 November
+- dark (true black): main screen: opened 29 November
 - Settings > Calendar links, None yet: opened a new screen or dialog
 - Settings > Sharing calendars: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
