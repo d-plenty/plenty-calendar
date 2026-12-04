@@ -89,84 +89,101 @@ Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Reminders](shots/025-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Widgets](shots/026-settings-widgets.png)  
+![Settings > Widgets](shots/025-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/027-settings-set-as-default.png)  
+![Settings > Set as default](shots/026-settings-set-as-default.png)  
 Settings > Set as default
 
 - Settings > Set as default: opened a new screen or dialog
 
-![Settings > About Set as default](shots/028-settings-about-set-as-default.png)  
+![Settings > About Set as default](shots/027-settings-about-set-as-default.png)  
 Settings > About Set as default
 
 - Settings > About Set as default: opened a new screen or dialog
 
-![Settings > Make it yours](shots/029-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/028-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/030-settings-accessibility.png)  
+![Settings > Accessibility](shots/029-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/031-settings-language-and-region.png)  
+![Settings > Language and region](shots/030-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/032-settings-plenty-connect.png)  
+![Settings > Reminders](shots/031-settings-reminders.png)  
+Settings > Reminders
+
+- Settings > Reminders: opened a new screen or dialog
+
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/032-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/033-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/033-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/034-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Phone calendars, Off](shots/034-settings-phone-calendars-off.png)  
+![Settings > Phone calendars, Off](shots/035-settings-phone-calendars-off.png)  
 Settings > Phone calendars, Off
 
 - Settings > Phone calendars, Off: opened a new screen or dialog
 
-![Settings > Your data](shots/035-settings-your-data.png)  
+![Settings > Your data](shots/036-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/036-settings-recycle-bin.png)  
+![Settings > Back up events automatically](shots/037-settings-back-up-events-automatically.png)  
+Settings > Back up events automatically
+
+- Settings > Back up events automatically: opened a new screen or dialog
+
+![Settings > About Back up events automatically](shots/038-settings-about-back-up-events-automatically.png)  
+Settings > About Back up events automatically
+
+- Settings > About Back up events automatically: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/039-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/037-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/040-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/038-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/041-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/039-settings-advanced.png)  
+![Settings > Advanced](shots/042-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/040-settings-about.png)  
+![Settings > About](shots/043-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -175,166 +192,183 @@ Settings > About
 ## dark
 
 
-![dark: first open 1](shots/041-dark-first-open-1.png)  
+![dark: first open 1](shots/044-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/042-dark-first-open-2.png)  
+![dark: first open 2](shots/045-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/043-dark-first-open-3.png)  
+![dark: first open 3](shots/046-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/044-dark-first-open-4.png)  
+![dark: first open 4](shots/047-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: first open 5](shots/045-dark-first-open-5.png)  
+![dark: first open 5](shots/048-dark-first-open-5.png)  
 dark: first open 5
 
-![dark: main screen](shots/046-dark-main-screen.png)  
+![dark: main screen](shots/049-dark-main-screen.png)  
 dark: main screen
 
-![dark: main screen: 29 November](shots/047-dark-main-screen-29-november.png)  
+![dark: main screen: 29 November](shots/050-dark-main-screen-29-november.png)  
 dark: main screen: 29 November
 
 - dark: main screen: opened 29 November
 
-![dark: main screen: 29 November > Go to today (changed)](shots/048-dark-main-screen-29-november-go-to-today-changed.png)  
+![dark: main screen: 29 November > Go to today (changed)](shots/051-dark-main-screen-29-november-go-to-today-changed.png)  
 dark: main screen: 29 November > Go to today (changed)
 
-![dark: main screen: 29 November > Calendars (changed)](shots/049-dark-main-screen-29-november-calendars-changed.png)  
+![dark: main screen: 29 November > Calendars (changed)](shots/052-dark-main-screen-29-november-calendars-changed.png)  
 dark: main screen: 29 November > Calendars (changed)
 
-![dark: main screen: 29 November > Settings](shots/050-dark-main-screen-29-november-settings.png)  
+![dark: main screen: 29 November > Settings](shots/053-dark-main-screen-29-november-settings.png)  
 dark: main screen: 29 November > Settings
 
-![dark: main screen: 29 November > More (changed)](shots/051-dark-main-screen-29-november-more-changed.png)  
+![dark: main screen: 29 November > More (changed)](shots/054-dark-main-screen-29-november-more-changed.png)  
 dark: main screen: 29 November > More (changed)
 
-![dark: main screen: 29 November > Week (changed)](shots/052-dark-main-screen-29-november-week-changed.png)  
+![dark: main screen: 29 November > Week (changed)](shots/055-dark-main-screen-29-november-week-changed.png)  
 dark: main screen: 29 November > Week (changed)
 
-![dark: top bar Calendars](shots/053-dark-top-bar-calendars.png)  
+![dark: top bar Calendars](shots/056-dark-top-bar-calendars.png)  
 dark: top bar Calendars
 
-![dark: top bar More](shots/054-dark-top-bar-more.png)  
+![dark: top bar More](shots/057-dark-top-bar-more.png)  
 dark: top bar More
 
-![dark: top bar Month](shots/055-dark-top-bar-month.png)  
+![dark: top bar Month](shots/058-dark-top-bar-month.png)  
 dark: top bar Month
 
-![dark: top bar Week](shots/056-dark-top-bar-week.png)  
+![dark: top bar Week](shots/059-dark-top-bar-week.png)  
 dark: top bar Week
 
-![dark: top bar Day](shots/057-dark-top-bar-day.png)  
+![dark: top bar Day](shots/060-dark-top-bar-day.png)  
 dark: top bar Day
 
-![dark: top bar Agenda](shots/058-dark-top-bar-agenda.png)  
+![dark: top bar Agenda](shots/061-dark-top-bar-agenda.png)  
 dark: top bar Agenda
 
-![dark: top bar Year](shots/059-dark-top-bar-year.png)  
+![dark: top bar Year](shots/062-dark-top-bar-year.png)  
 dark: top bar Year
 
-![dark: settings](shots/060-dark-settings.png)  
+![dark: settings](shots/063-dark-settings.png)  
 dark: settings
 
-![Settings > Calendar links, None yet](shots/061-settings-calendar-links-none-yet.png)  
+![Settings > Calendar links, None yet](shots/064-settings-calendar-links-none-yet.png)  
 Settings > Calendar links, None yet
 
 - Settings > Calendar links, None yet: opened a new screen or dialog
 
-![Settings > Sharing calendars](shots/062-settings-sharing-calendars.png)  
+![Settings > Sharing calendars](shots/065-settings-sharing-calendars.png)  
 Settings > Sharing calendars
 
 - Settings > Sharing calendars: opened a new screen or dialog
 
-![Settings > New events and lists](shots/063-settings-new-events-and-lists.png)  
+![Settings > New events and lists](shots/066-settings-new-events-and-lists.png)  
 Settings > New events and lists
 
 - Settings > New events and lists: opened a new screen or dialog
 
-![Settings > Views](shots/064-settings-views.png)  
+![Settings > Views](shots/067-settings-views.png)  
 Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Reminders](shots/065-settings-reminders.png)  
-Settings > Reminders
-
-- Settings > Reminders: opened a new screen or dialog
-
-![Settings > Widgets](shots/066-settings-widgets.png)  
+![Settings > Widgets](shots/068-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/067-settings-set-as-default.png)  
+![Settings > Set as default](shots/069-settings-set-as-default.png)  
 Settings > Set as default
 
 - Settings > Set as default: opened a new screen or dialog
 
-![Settings > About Set as default](shots/068-settings-about-set-as-default.png)  
+![Settings > About Set as default](shots/070-settings-about-set-as-default.png)  
 Settings > About Set as default
 
 - Settings > About Set as default: opened a new screen or dialog
 
-![Settings > Make it yours](shots/069-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/071-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/070-settings-accessibility.png)  
+![Settings > Accessibility](shots/072-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/071-settings-language-and-region.png)  
+![Settings > Language and region](shots/073-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/072-settings-plenty-connect.png)  
+![Settings > Reminders](shots/074-settings-reminders.png)  
+Settings > Reminders
+
+- Settings > Reminders: opened a new screen or dialog
+
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/075-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/076-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/073-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/077-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Phone calendars, Off](shots/074-settings-phone-calendars-off.png)  
+![Settings > Phone calendars, Off](shots/078-settings-phone-calendars-off.png)  
 Settings > Phone calendars, Off
 
 - Settings > Phone calendars, Off: opened a new screen or dialog
 
-![Settings > Your data](shots/075-settings-your-data.png)  
+![Settings > Your data](shots/079-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/076-settings-recycle-bin.png)  
+![Settings > Back up events automatically](shots/080-settings-back-up-events-automatically.png)  
+Settings > Back up events automatically
+
+- Settings > Back up events automatically: opened a new screen or dialog
+
+![Settings > About Back up events automatically](shots/081-settings-about-back-up-events-automatically.png)  
+Settings > About Back up events automatically
+
+- Settings > About Back up events automatically: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/082-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/077-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/083-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/078-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/084-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/079-settings-advanced.png)  
+![Settings > Advanced](shots/085-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/080-settings-about.png)  
+![Settings > About](shots/086-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -343,5 +377,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/081-app-drawer.png)  
+![app drawer](shots/087-app-drawer.png)  
 app drawer

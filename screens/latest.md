@@ -1,23 +1,15 @@
 # screens: success
 
-- commit: afd2a3d999753ff90d0ed412d0afe476536be1d0
+- commit: 06615bb4b7de5dce469c77bba0cbf7ed59d8538c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47193891458
-- time: 2026-12-03T20:33:53Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47229828162
+- time: 2026-12-04T00:02:50Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:112:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:120:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:129:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:137:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:146:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:154:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:162:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/databases/EventsDatabase.kt:178:34 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/dialogs/DateTimePatternInfoDialog.kt:14:75 Lambda expression is never invoked. To create a scoped block, use 'run { ... }'.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:173:11 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:520:27 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
@@ -63,7 +55,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796328941703.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796341404255.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -73,7 +65,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 49s
+BUILD SUCCESSFUL in 3m 1s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -84,17 +76,21 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Sharing calendars: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
 - Settings > Views: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
 - Settings > Widgets: opened a new screen or dialog
 - Settings > Set as default: opened a new screen or dialog
 - Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
+- Settings > Reminders: opened a new screen or dialog
+- Settings > Notification settings: opened another app (com.android.settings)
+- Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Accounts and sync: opened a new screen or dialog
 - Settings > Phone calendars, Off: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
+- Settings > Back up events automatically: opened a new screen or dialog
+- Settings > About Back up events automatically: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
@@ -109,17 +105,21 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Sharing calendars: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
 - Settings > Views: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
 - Settings > Widgets: opened a new screen or dialog
 - Settings > Set as default: opened a new screen or dialog
 - Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
+- Settings > Reminders: opened a new screen or dialog
+- Settings > Notification settings: opened another app (com.android.settings)
+- Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Accounts and sync: opened a new screen or dialog
 - Settings > Phone calendars, Off: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
+- Settings > Back up events automatically: opened a new screen or dialog
+- Settings > About Back up events automatically: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
