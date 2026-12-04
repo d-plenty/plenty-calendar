@@ -1,18 +1,15 @@
 # screens: success
 
-- commit: 1719f728c432fcdd81701bed4fdc8ad3bb0a35c8
+- commit: ab5eda2bafe97768643155a5c9b8f1b60aac07c1
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47282708004
-- time: 2026-12-04T07:21:07Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47339432586
+- time: 2026-12-04T13:42:33Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:173:11 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:520:27 'var reminderSoundUri: String' is deprecated. Not used on Oreo+ devices.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:529:28 'var lastSoundUri: String' is deprecated. Not used on Oreo+ devices.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:540:16 'var lastSoundUri: String' is deprecated. Not used on Oreo+ devices.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:804:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/extensions/Context.kt:1096:14 'fun updateTaskCompletion(id: Long, newFlags: Int): Unit' is deprecated. Use Context.updateTaskCompletion() instead unless you know what you are doing.
@@ -54,7 +51,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796366989379.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796389238531.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -64,9 +61,13 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m
+BUILD SUCCESSFUL in 2m 4s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
 Screen: normal, 1080x2400
 
 ## light
@@ -100,7 +101,6 @@ Screen: normal, 1080x2400
 
 ## dark (true black)
 
-- dark (true black): main screen: opened 29 November
 - Settings > Calendar links, None yet: opened a new screen or dialog
 - Settings > Sharing calendars: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
