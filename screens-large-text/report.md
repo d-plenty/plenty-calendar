@@ -261,210 +261,244 @@ Settings > About
 ![dark (true black): first open 1](shots/060-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): main screen](shots/061-dark-true-black-main-screen.png)  
+![dark (true black): first open 2](shots/061-dark-true-black-first-open-2.png)  
+dark (true black): first open 2
+
+![dark (true black): first open 3](shots/062-dark-true-black-first-open-3.png)  
+dark (true black): first open 3
+
+![dark (true black): first open 4](shots/063-dark-true-black-first-open-4.png)  
+dark (true black): first open 4
+
+![dark (true black): first open 5](shots/064-dark-true-black-first-open-5.png)  
+dark (true black): first open 5
+
+![dark (true black): main screen](shots/065-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): tab 3 January](shots/062-dark-true-black-tab-3-january.png)  
+![dark (true black): main screen: December](shots/066-dark-true-black-main-screen-december.png)  
+dark (true black): main screen: December
+
+- dark (true black): main screen: opened December
+
+![dark (true black): main screen: Go to next month](shots/067-dark-true-black-main-screen-go-to-next-month.png)  
+dark (true black): main screen: Go to next month
+
+- dark (true black): main screen: opened Go to next month
+
+![dark (true black): main screen: Go to next month > Go to today (changed)](shots/068-dark-true-black-main-screen-go-to-next-month-go-to-today-cha.png)  
+dark (true black): main screen: Go to next month > Go to today (changed)
+
+![dark (true black): tab 3 January](shots/069-dark-true-black-tab-3-january.png)  
 dark (true black): tab 3 January
 
-![dark (true black): tab 3 January: January 3 2027 (Sun)](shots/063-dark-true-black-tab-3-january-january-3-2027-sun.png)  
+![dark (true black): tab 3 January: January 3 2027 (Sun)](shots/070-dark-true-black-tab-3-january-january-3-2027-sun.png)  
 dark (true black): tab 3 January: January 3 2027 (Sun)
 
 - dark (true black): tab 3 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 4 January](shots/064-dark-true-black-tab-4-january.png)  
+![dark (true black): tab 4 January](shots/071-dark-true-black-tab-4-january.png)  
 dark (true black): tab 4 January
 
-![dark (true black): tab 4 January: January 3 2027 (Sun)](shots/065-dark-true-black-tab-4-january-january-3-2027-sun.png)  
+![dark (true black): tab 4 January: January 3 2027 (Sun)](shots/072-dark-true-black-tab-4-january-january-3-2027-sun.png)  
 dark (true black): tab 4 January: January 3 2027 (Sun)
 
 - dark (true black): tab 4 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 5 January](shots/066-dark-true-black-tab-5-january.png)  
+![dark (true black): tab 5 January](shots/073-dark-true-black-tab-5-january.png)  
 dark (true black): tab 5 January
 
-![dark (true black): tab 5 January: January 3 2027 (Sun)](shots/067-dark-true-black-tab-5-january-january-3-2027-sun.png)  
+![dark (true black): tab 5 January: January 3 2027 (Sun)](shots/074-dark-true-black-tab-5-january-january-3-2027-sun.png)  
 dark (true black): tab 5 January: January 3 2027 (Sun)
 
 - dark (true black): tab 5 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 6 January](shots/068-dark-true-black-tab-6-january.png)  
+![dark (true black): tab 6 January](shots/075-dark-true-black-tab-6-january.png)  
 dark (true black): tab 6 January
 
-![dark (true black): tab 6 January: January 3 2027 (Sun)](shots/069-dark-true-black-tab-6-january-january-3-2027-sun.png)  
+![dark (true black): tab 6 January: January 3 2027 (Sun)](shots/076-dark-true-black-tab-6-january-january-3-2027-sun.png)  
 dark (true black): tab 6 January: January 3 2027 (Sun)
 
 - dark (true black): tab 6 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 7 January](shots/070-dark-true-black-tab-7-january.png)  
+![dark (true black): tab 7 January](shots/077-dark-true-black-tab-7-january.png)  
 dark (true black): tab 7 January
 
-![dark (true black): tab 7 January: January 3 2027 (Sun)](shots/071-dark-true-black-tab-7-january-january-3-2027-sun.png)  
+![dark (true black): tab 7 January: January 3 2027 (Sun)](shots/078-dark-true-black-tab-7-january-january-3-2027-sun.png)  
 dark (true black): tab 7 January: January 3 2027 (Sun)
 
 - dark (true black): tab 7 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 8 January](shots/072-dark-true-black-tab-8-january.png)  
+![dark (true black): tab 8 January](shots/079-dark-true-black-tab-8-january.png)  
 dark (true black): tab 8 January
 
-![dark (true black): tab 8 January: January 3 2027 (Sun)](shots/073-dark-true-black-tab-8-january-january-3-2027-sun.png)  
+![dark (true black): tab 8 January: January 3 2027 (Sun)](shots/080-dark-true-black-tab-8-january-january-3-2027-sun.png)  
 dark (true black): tab 8 January: January 3 2027 (Sun)
 
 - dark (true black): tab 8 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 9 January](shots/074-dark-true-black-tab-9-january.png)  
+![dark (true black): tab 9 January](shots/081-dark-true-black-tab-9-january.png)  
 dark (true black): tab 9 January
 
-![dark (true black): tab 9 January: January 3 2027 (Sun)](shots/075-dark-true-black-tab-9-january-january-3-2027-sun.png)  
+![dark (true black): tab 9 January: January 3 2027 (Sun)](shots/082-dark-true-black-tab-9-january-january-3-2027-sun.png)  
 dark (true black): tab 9 January: January 3 2027 (Sun)
 
 - dark (true black): tab 9 January: opened January 3 2027 (Sun)
 
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Go to today (changed)](shots/076-dark-true-black-tab-9-january-january-3-2027-sun-go-to-today.png)  
+![dark (true black): tab 9 January: January 3 2027 (Sun) > Go to today (changed)](shots/083-dark-true-black-tab-9-january-january-3-2027-sun-go-to-today.png)  
 dark (true black): tab 9 January: January 3 2027 (Sun) > Go to today (changed)
 
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Calendars (changed)](shots/077-dark-true-black-tab-9-january-january-3-2027-sun-calendars-c.png)  
+![dark (true black): tab 9 January: January 3 2027 (Sun) > Calendars (changed)](shots/084-dark-true-black-tab-9-january-january-3-2027-sun-calendars-c.png)  
 dark (true black): tab 9 January: January 3 2027 (Sun) > Calendars (changed)
 
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Settings](shots/078-dark-true-black-tab-9-january-january-3-2027-sun-settings.png)  
+![dark (true black): tab 9 January: January 3 2027 (Sun) > Settings](shots/085-dark-true-black-tab-9-january-january-3-2027-sun-settings.png)  
 dark (true black): tab 9 January: January 3 2027 (Sun) > Settings
 
-![dark (true black): tab 9 January: January 3 2027 (Sun) > More (changed)](shots/079-dark-true-black-tab-9-january-january-3-2027-sun-more-change.png)  
+![dark (true black): tab 9 January: January 3 2027 (Sun) > More (changed)](shots/086-dark-true-black-tab-9-january-january-3-2027-sun-more-change.png)  
 dark (true black): tab 9 January: January 3 2027 (Sun) > More (changed)
 
-![dark (true black): tab New event](shots/080-dark-true-black-tab-new-event.png)  
+![dark (true black): tab New event](shots/087-dark-true-black-tab-new-event.png)  
 dark (true black): tab New event
 
-![dark (true black): tab Show a smaller month, with the day's events under it](shots/081-dark-true-black-tab-show-a-smaller-month-with-the-day-s-even.png)  
+![dark (true black): tab Show a smaller month, with the day's events under it](shots/088-dark-true-black-tab-show-a-smaller-month-with-the-day-s-even.png)  
 dark (true black): tab Show a smaller month, with the day's events under it
 
-![dark (true black): top bar Calendars](shots/082-dark-true-black-top-bar-calendars.png)  
+![dark (true black): top bar Calendars](shots/089-dark-true-black-top-bar-calendars.png)  
 dark (true black): top bar Calendars
 
-![dark (true black): top bar More](shots/083-dark-true-black-top-bar-more.png)  
+![dark (true black): top bar More](shots/090-dark-true-black-top-bar-more.png)  
 dark (true black): top bar More
 
-![dark (true black): top bar Week](shots/084-dark-true-black-top-bar-week.png)  
+![dark (true black): top bar Week](shots/091-dark-true-black-top-bar-week.png)  
 dark (true black): top bar Week
 
-![dark (true black): settings](shots/085-dark-true-black-settings.png)  
+![dark (true black): top bar Day](shots/092-dark-true-black-top-bar-day.png)  
+dark (true black): top bar Day
+
+![dark (true black): top bar Agenda](shots/093-dark-true-black-top-bar-agenda.png)  
+dark (true black): top bar Agenda
+
+![dark (true black): top bar Year](shots/094-dark-true-black-top-bar-year.png)  
+dark (true black): top bar Year
+
+![dark (true black): settings](shots/095-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Calendar links, None yet](shots/086-settings-calendar-links-none-yet.png)  
+![Settings > Calendar links, None yet](shots/096-settings-calendar-links-none-yet.png)  
 Settings > Calendar links, None yet
 
 - Settings > Calendar links, None yet: opened a new screen or dialog
 
-![Settings > Sharing calendars](shots/087-settings-sharing-calendars.png)  
+![Settings > Sharing calendars](shots/097-settings-sharing-calendars.png)  
 Settings > Sharing calendars
 
 - Settings > Sharing calendars: opened a new screen or dialog
 
-![Settings > New events and lists](shots/088-settings-new-events-and-lists.png)  
+![Settings > New events and lists](shots/098-settings-new-events-and-lists.png)  
 Settings > New events and lists
 
 - Settings > New events and lists: opened a new screen or dialog
 
-![Settings > Views](shots/089-settings-views.png)  
+![Settings > Views](shots/099-settings-views.png)  
 Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Widgets](shots/090-settings-widgets.png)  
+![Settings > Widgets](shots/100-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/091-settings-set-as-default.png)  
+![Settings > Set as default](shots/101-settings-set-as-default.png)  
 Settings > Set as default
 
 - Settings > Set as default: opened a new screen or dialog
 
-![Settings > About Set as default](shots/092-settings-about-set-as-default.png)  
+![Settings > About Set as default](shots/102-settings-about-set-as-default.png)  
 Settings > About Set as default
 
 - Settings > About Set as default: opened a new screen or dialog
 
-![Settings > Make it yours](shots/093-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/103-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/094-settings-accessibility.png)  
+![Settings > Accessibility](shots/104-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/095-settings-language-and-region.png)  
+![Settings > Language and region](shots/105-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders](shots/096-settings-reminders.png)  
+![Settings > Reminders](shots/106-settings-reminders.png)  
 Settings > Reminders
 
 - Settings > Reminders: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/097-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/107-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/098-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/108-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/099-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/109-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Phone calendars, Off](shots/100-settings-phone-calendars-off.png)  
+![Settings > Phone calendars, Off](shots/110-settings-phone-calendars-off.png)  
 Settings > Phone calendars, Off
 
 - Settings > Phone calendars, Off: opened a new screen or dialog
 
-![Settings > Your data](shots/101-settings-your-data.png)  
+![Settings > Your data](shots/111-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Back up events automatically](shots/102-settings-back-up-events-automatically.png)  
+![Settings > Back up events automatically](shots/112-settings-back-up-events-automatically.png)  
 Settings > Back up events automatically
 
 - Settings > Back up events automatically: opened a new screen or dialog
 
-![Settings > About Back up events automatically](shots/103-settings-about-back-up-events-automatically.png)  
+![Settings > About Back up events automatically](shots/113-settings-about-back-up-events-automatically.png)  
 Settings > About Back up events automatically
 
 - Settings > About Back up events automatically: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/104-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/114-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/105-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/115-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/106-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/116-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/107-settings-advanced.png)  
+![Settings > Advanced](shots/117-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/108-settings-about.png)  
+![Settings > About](shots/118-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -473,5 +507,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/109-app-drawer.png)  
+![app drawer](shots/119-app-drawer.png)  
 app drawer
