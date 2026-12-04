@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 06615bb4b7de5dce469c77bba0cbf7ed59d8538c
+- commit: 3d73e7a7afa26a9429f313bf662ba0e07ed579a0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47229828162
-- time: 2026-12-04T00:02:50Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47235693987
+- time: 2026-12-04T00:44:47Z
 
 ## Errors
 ```
@@ -55,7 +55,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796341404255.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796344012536.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -65,7 +65,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 1s
+BUILD SUCCESSFUL in 2m 14s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
