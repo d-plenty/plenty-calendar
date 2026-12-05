@@ -1,9 +1,9 @@
 # household: success
 
-- commit: 357fdb8e1a019aa25cac96a4e57d4a8e4a26ad1c
+- commit: 511248763b0c98b716c7a386b2a9b74e27659795
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47450305067
-- time: 2026-12-05T00:10:50Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47495635377
+- time: 2026-12-05T08:05:16Z
 
 ## Errors
 ```
@@ -76,7 +76,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796428580274.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796456931822.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -86,7 +86,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 29s
+BUILD SUCCESSFUL in 2m 17s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_Ow5x1xJA.", "removed", null], ["Work phone", "dev_CPBeKocF.", "on", null], ["Google sdk_gphone64_x86_64", "dev_7N2CN13p.", "on", null]], "records": {"calendars": {"dev_7N2CN13p.": 2, "dev_CPBeKocF.": 1}, "events": {"dev_7N2CN13p.": 1, "dev_CPBeKocF.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_Ow5x1xJA.", "removed", null], ["Work phone", "dev_CPBeKocF.", "on", null], ["Google sdk_gphone64_x86_64", "dev_7N2CN13p.", "removed", "dev_Dl4JjwOrT4TH"], ["Google sdk_gphone64_x86_64", "dev_Dl4JjwOr.", "on", null]], "records": {"calendars": {"dev_CPBeKocF.": 1, "dev_Dl4JjwOr.": 2}, "events": {"dev_CPBeKocF.": 1, "dev_Dl4JjwOr.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_Ow5x1xJA.", "removed", null], ["Work phone", "dev_CPBeKocF.", "on", null], ["Google sdk_gphone64_x86_64", "dev_7N2CN13p.", "removed", "dev_Dl4JjwOrT4TH"], ["Google sdk_gphone64_x86_64", "dev_Dl4JjwOr.", "on", null]], "records": {"calendars": {"dev_CPBeKocF.": 1, "dev_Dl4JjwOr.": 2}, "events": {"dev_CPBeKocF.": 1, "dev_Dl4JjwOr.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_9lXRHxSB.", "removed", null], ["Work phone", "dev_TKWJGinC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LSPorsBO.", "on", null]], "records": {"calendars": {"dev_LSPorsBO.": 2, "dev_TKWJGinC.": 1}, "events": {"dev_LSPorsBO.": 1, "dev_TKWJGinC.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_9lXRHxSB.", "removed", null], ["Work phone", "dev_TKWJGinC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LSPorsBO.", "removed", "dev_mKiCvScC021p"], ["Google sdk_gphone64_x86_64", "dev_mKiCvScC.", "on", null]], "records": {"calendars": {"dev_TKWJGinC.": 1, "dev_mKiCvScC.": 2}, "events": {"dev_TKWJGinC.": 1, "dev_mKiCvScC.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_9lXRHxSB.", "removed", null], ["Work phone", "dev_TKWJGinC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LSPorsBO.", "removed", "dev_mKiCvScC021p"], ["Google sdk_gphone64_x86_64", "dev_mKiCvScC.", "on", null]], "records": {"calendars": {"dev_TKWJGinC.": 1, "dev_mKiCvScC.": 2}, "events": {"dev_TKWJGinC.": 1, "dev_mKiCvScC.": 1}}}
 0 problems
 ```
