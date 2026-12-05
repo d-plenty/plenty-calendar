@@ -178,6 +178,8 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
+- Settings > Help: opened another app (com.android.chrome)
+
 
 ## dark (true black)
 
@@ -351,9 +353,16 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
+- Settings > Help: opened another app (com.android.chrome)
+
+![Settings > About](shots/083-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
+
 
 ## The icon on the home screen
 
 
-![app drawer](shots/083-app-drawer.png)  
+![app drawer](shots/084-app-drawer.png)  
 app drawer
