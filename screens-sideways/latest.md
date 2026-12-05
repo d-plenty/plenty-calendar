@@ -1,15 +1,75 @@
 # screens-sideways: success
 
-- commit: b3298df7951dd40516e4f80bf88bb1fc17d71632
+- commit: cf8cffd85fd8480c66483a8c8e8cf87eb6c78a27
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47519004085
-- time: 2026-12-05T12:50:23Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47523257553
+- time: 2026-12-05T13:26:51Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/WeekFragment.kt:291:45 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/WeekFragment.kt:842:38 'fun startDrag(p0: ClipData!, p1: View.DragShadowBuilder!, p2: Any!, p3: Int): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/WeekFragmentsHolder.kt:284:40 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/WeekFragmentsHolder.kt:295:13 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/WeekFragmentsHolder.kt:298:17 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/fragments/YearFragment.kt:102:45 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/Config.kt:323:74 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/EventsHelper.kt:571:39 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/IcsImporter.kt:547:36 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/MyWidgetDateProvider.kt:30:30 'fun notifyAppWidgetViewDataChanged(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/MyWidgetListProvider.kt:74:27 'fun setRemoteAdapter(p0: Int, p1: Intent!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/MyWidgetListProvider.kt:84:34 'fun notifyAppWidgetViewDataChanged(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/helpers/MyWidgetListProvider.kt:145:27 'fun setRemoteAdapter(p0: Int, p1: Intent!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/jobs/CalDAVUpdateListener.kt:22:28 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/models/Event.kt:204:55 Redundant call of conversion method.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/models/Event.kt:211:80 Redundant call of conversion method.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/MarkCompletedService.kt:12:30 'constructor(p0: String!): IntentService' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/MarkCompletedService.kt:12:30 'class IntentService : Service' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:10:23 'constructor(p0: String!): IntentService' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:10:23 'class IntentService : Service' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:11:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:dexBuilderFossDebug
+> Task :app:mergeProjectDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796476117588.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 7s
+66 actionable tasks: 66 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+Screen: sideways, 2400x1080
+
+## light
+
+- Settings > Plenty Connect, Not set up: opened a new screen or dialog
 - Settings > Plenty Connect, Not set up > Scan the QR code: opened a new screen or dialog
 - Settings > Plenty Connect, Not set up > About Scan the QR code: opened a new screen or dialog
 - Settings > Plenty Connect, Not set up > Paste a join link: opened a new screen or dialog
@@ -44,66 +104,6 @@
 - Settings > Widgets > Widget colours: opened a new screen or dialog
 - Settings > Widgets > About Widget colours: opened a new screen or dialog
 - Settings > Widgets > The list widget opens, Daily view: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
-- Settings > Make it yours > About Light or dark: opened a new screen or dialog
-- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
-- Settings > Make it yours > About Style: opened a new screen or dialog
-- Settings > Make it yours > True black in dark mode: changed something on the page
-- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
-- Settings > Make it yours > Home Assistant colour, Teal #18BCF2: opened a new screen or dialog
-- Settings > Make it yours > About Home Assistant colour: opened a new screen or dialog
-- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
-- Settings > Make it yours > Settings: opened a new screen or dialog
-- Settings > Make it yours > Search: **nothing happened**
-- Settings > Make it yours > 29 November: opened a new screen or dialog
-- Settings > Make it yours > December: opened a new screen or dialog
-- Settings > Make it yours > 30 November: changed something on the page
-- Settings > Make it yours > 1 December: changed something on the page
-- Settings > Make it yours > 2 December: changed something on the page
-- Settings > Make it yours > 3 December: changed something on the page
-- Settings > Make it yours > 4 December: changed something on the page
-- Settings > Make it yours > 5 December: changed something on the page
-- Settings > Make it yours > 6 December: changed something on the page
-- Settings > Make it yours > 7 December: changed something on the page
-- Settings > Make it yours > 8 December: changed something on the page
-- Settings > Make it yours > 9 December: changed something on the page
-- Settings > Make it yours > 10 December: changed something on the page
-- Settings > Make it yours > 11 December: changed something on the page
-- Settings > Make it yours > 12 December: changed something on the page
-- Settings > Make it yours > 13 December: changed something on the page
-- Settings > Make it yours > 14 December: changed something on the page
-- Settings > Make it yours > 15 December: changed something on the page
-- Settings > Make it yours > 16 December: changed something on the page
-- Settings > Make it yours > 17 December: changed something on the page
-- Settings > Make it yours > 18 December: changed something on the page
-- Settings > Make it yours > 19 December: changed something on the page
-- Settings > Make it yours > 20 December: changed something on the page
-- Settings > Make it yours > 21 December: changed something on the page
-- Settings > Make it yours > 22 December: changed something on the page
-- Settings > Make it yours > 23 December: changed something on the page
-- Settings > Make it yours > 24 December: changed something on the page
-- Settings > Make it yours > 25 December: changed something on the page
-- Settings > Make it yours > 26 December: changed something on the page
-- Settings > Make it yours > 27 December: changed something on the page
-- Settings > Make it yours > 28 December: changed something on the page
-- Settings > Make it yours > 29 December: changed something on the page
-- Settings > Make it yours > 30 December: changed something on the page
-- Settings > Make it yours > 31 December: changed something on the page
-- Settings > Make it yours > 1 January: changed something on the page
-- Settings > Make it yours > 2 January: changed something on the page
-- Settings > Make it yours > 3 January: changed something on the page
-- Settings > Make it yours > 4 January: changed something on the page
-- Settings > Make it yours > 5 January: changed something on the page
-- Settings > Make it yours > 6 January: changed something on the page
-- Settings > Make it yours > 7 January: changed something on the page
-- Settings > Make it yours > 8 January: changed something on the page
-- Settings > Make it yours > 9 January: changed something on the page
-- Settings > Make it yours > Calendars: opened a new screen or dialog
-- Settings > Make it yours > Month: opened a new screen or dialog
-- Settings > Make it yours > Add: opened a new screen or dialog
-- Settings > Make it yours > Today: **nothing happened**
-- Settings > Make it yours > Menu: opened a new screen or dialog
 
 ## dark (true black)
 
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-2 problems
+0 problems
 ```
