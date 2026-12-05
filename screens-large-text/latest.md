@@ -1,32 +1,21 @@
 # screens-large-text: success
 
-- commit: 511248763b0c98b716c7a386b2a9b74e27659795
+- commit: d058a78c537a8770940327c45957cb9bf916c1c7
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47495635427
-- time: 2026-12-05T08:56:12Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47514555859
+- time: 2026-12-05T11:50:41Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/models/Event.kt:204:55 Redundant call of conversion method.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/models/Event.kt:211:80 Redundant call of conversion method.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/MarkCompletedService.kt:12:30 'constructor(p0: String!): IntentService' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/MarkCompletedService.kt:12:30 'class IntentService : Service' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:10:23 'constructor(p0: String!): IntentService' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:10:23 'class IntentService : Service' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/org/fossify/calendar/services/SnoozeService.kt:11:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
-
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
 > Task :app:mergeProjectDexFossDebug
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796456757400.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796470075041.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -36,7 +25,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 43s
+BUILD SUCCESSFUL in 2m 53s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -45,6 +34,20 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
   n = find(name, clickable_only=True) or n
 /home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:349: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
 /home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
 /home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -57,69 +60,66 @@ Screen: large-text, 1080x2400, text 1.5x
 
 - light: main screen: opened December
 - light: main screen: opened Go to next month
-- light: tab 3 January: opened January 3 2027 (Sun)
-- light: tab 4 January: opened January 3 2027 (Sun)
-- light: tab 5 January: opened January 3 2027 (Sun)
-- light: tab 6 January: opened January 3 2027 (Sun)
-- light: tab 7 January: opened January 3 2027 (Sun)
-- light: tab 8 January: opened January 3 2027 (Sun)
-- light: tab 9 January: opened January 3 2027 (Sun)
-- Settings > Calendar links, None yet: opened a new screen or dialog
-- Settings > Sharing calendars: opened a new screen or dialog
+- light: tab Month: opened Where it's kept: On your account. Tap to change
+- Settings > Accounts and sync, Not set up: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up > Plenty Connect, Not set up: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up > Show calendars from phone accounts: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up > About Show calendars from phone accounts: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up > Get DAVx⁵ (free on F-Droid): opened another app (com.android.chrome)
+- Settings > Accounts and sync, Not set up > Add an account: opened another app (com.android.settings)
+- Settings > Calendars, 1 calendar: opened a new screen or dialog
+- Settings > Calendars, 1 calendar > Calendars from phone accounts: opened a new screen or dialog
+- Settings > Calendars, 1 calendar > How sharing works: opened a new screen or dialog
+- Settings > Calendars, 1 calendar > Plenty Connect: opened a new screen or dialog
+- Settings > Calendars, 1 calendar > Add a linked calendar: opened a new screen or dialog
+- Settings > Calendars, 1 calendar > Local calendar. On this phone · not connected to a server: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
+- Settings > New events and lists > Calendar for new events, Last used one: opened a new screen or dialog
+- Settings > New events and lists > Starts at, Next full hour: opened a new screen or dialog
+- Settings > New events and lists > Lasts, 0 minutes: opened a new screen or dialog
 - Settings > Views: opened a new screen or dialog
+- Settings > Views > Calendars: opened a new screen or dialog
+- Settings > Views > Highlight weekends: changed something on the page
+- Settings > Views > Start the day at, 7 AM: opened a new screen or dialog
+- Settings > Views > Start the week with today: changed something on the page
+- Settings > Views > Change how many days show: changed something on the page
+- Settings > Views > About Change how many days show: opened a new screen or dialog
+- Settings > Views > All-night events at the top: changed something on the page
+- Settings > Views > About All-night events at the top: opened a new screen or dialog
+- Settings > Views > Week numbers: changed something on the page
+- Settings > Views > Grid lines: changed something on the page
 - Settings > Widgets: opened a new screen or dialog
-- Settings > Set as default: opened a new screen or dialog
-- Settings > About Set as default: opened a new screen or dialog
+- Settings > Widgets > Widget colours: opened a new screen or dialog
+- Settings > Widgets > About Widget colours: opened a new screen or dialog
+- Settings > Widgets > The list widget opens, Daily view: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Reminders: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Accounts and sync: opened a new screen or dialog
-- Settings > Phone calendars, Off: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Back up events automatically: opened a new screen or dialog
-- Settings > About Back up events automatically: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
+- Settings > Make it yours > About Style: opened a new screen or dialog
+- Settings > Make it yours > True black in dark mode: changed something on the page
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
+- Settings > Make it yours > Home Assistant colour, Teal #18BCF2: opened a new screen or dialog
+- Settings > Make it yours > About Home Assistant colour: opened a new screen or dialog
+- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
 
 ## dark (true black)
 
 - dark (true black): main screen: opened December
 - dark (true black): main screen: opened Go to next month
-- dark (true black): tab 3 January: opened January 3 2027 (Sun)
-- dark (true black): tab 4 January: opened January 3 2027 (Sun)
-- dark (true black): tab 5 January: opened January 3 2027 (Sun)
-- dark (true black): tab 6 January: opened January 3 2027 (Sun)
-- dark (true black): tab 7 January: opened January 3 2027 (Sun)
-- dark (true black): tab 8 January: opened January 3 2027 (Sun)
-- dark (true black): tab 9 January: opened January 3 2027 (Sun)
-- Settings > Calendar links, None yet: opened a new screen or dialog
-- Settings > Sharing calendars: opened a new screen or dialog
+- dark (true black): tab Month: opened Where it's kept: On your account. Tap to change
+- Settings > Accounts and sync, Not set up: opened a new screen or dialog
+- Settings > Calendars, 1 calendar: opened a new screen or dialog
 - Settings > New events and lists: opened a new screen or dialog
 - Settings > Views: opened a new screen or dialog
 - Settings > Widgets: opened a new screen or dialog
-- Settings > Set as default: opened a new screen or dialog
-- Settings > About Set as default: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
 - Settings > Reminders: opened a new screen or dialog
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Accounts and sync: opened a new screen or dialog
-- Settings > Phone calendars, Off: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
-- Settings > Back up events automatically: opened a new screen or dialog
-- Settings > About Back up events automatically: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog

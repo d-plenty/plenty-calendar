@@ -37,222 +37,242 @@ light: main screen: Go to next month
 
 - light: main screen: opened Go to next month
 
-![light: main screen: Go to next month > Go to today (changed)](shots/009-light-main-screen-go-to-next-month-go-to-today-changed.png)  
-light: main screen: Go to next month > Go to today (changed)
+![light: main screen: Go to next month > Settings](shots/009-light-main-screen-go-to-next-month-settings.png)  
+light: main screen: Go to next month > Settings
 
-![light: tab 3 January](shots/010-light-tab-3-january.png)  
-light: tab 3 January
+![light: main screen: Go to next month > Go to previous month (changed)](shots/010-light-main-screen-go-to-next-month-go-to-previous-month-chan.png)  
+light: main screen: Go to next month > Go to previous month (changed)
 
-![light: tab 3 January: January 3 2027 (Sun)](shots/011-light-tab-3-january-january-3-2027-sun.png)  
-light: tab 3 January: January 3 2027 (Sun)
+![light: main screen: Go to next month > January 2027 (changed)](shots/011-light-main-screen-go-to-next-month-january-2027-changed.png)  
+light: main screen: Go to next month > January 2027 (changed)
 
-- light: tab 3 January: opened January 3 2027 (Sun)
+![light: main screen: Go to next month > Go to next month (changed)](shots/012-light-main-screen-go-to-next-month-go-to-next-month-changed.png)  
+light: main screen: Go to next month > Go to next month (changed)
 
-![light: tab 4 January](shots/012-light-tab-4-january.png)  
-light: tab 4 January
-
-![light: tab 4 January: January 3 2027 (Sun)](shots/013-light-tab-4-january-january-3-2027-sun.png)  
-light: tab 4 January: January 3 2027 (Sun)
-
-- light: tab 4 January: opened January 3 2027 (Sun)
-
-![light: tab 5 January](shots/014-light-tab-5-january.png)  
-light: tab 5 January
-
-![light: tab 5 January: January 3 2027 (Sun)](shots/015-light-tab-5-january-january-3-2027-sun.png)  
-light: tab 5 January: January 3 2027 (Sun)
-
-- light: tab 5 January: opened January 3 2027 (Sun)
-
-![light: tab 6 January](shots/016-light-tab-6-january.png)  
-light: tab 6 January
-
-![light: tab 6 January: January 3 2027 (Sun)](shots/017-light-tab-6-january-january-3-2027-sun.png)  
-light: tab 6 January: January 3 2027 (Sun)
-
-- light: tab 6 January: opened January 3 2027 (Sun)
-
-![light: tab 7 January](shots/018-light-tab-7-january.png)  
-light: tab 7 January
-
-![light: tab 7 January: January 3 2027 (Sun)](shots/019-light-tab-7-january-january-3-2027-sun.png)  
-light: tab 7 January: January 3 2027 (Sun)
-
-- light: tab 7 January: opened January 3 2027 (Sun)
-
-![light: tab 8 January](shots/020-light-tab-8-january.png)  
-light: tab 8 January
-
-![light: tab 8 January: January 3 2027 (Sun)](shots/021-light-tab-8-january-january-3-2027-sun.png)  
-light: tab 8 January: January 3 2027 (Sun)
-
-- light: tab 8 January: opened January 3 2027 (Sun)
-
-![light: tab 9 January](shots/022-light-tab-9-january.png)  
-light: tab 9 January
-
-![light: tab 9 January: January 3 2027 (Sun)](shots/023-light-tab-9-january-january-3-2027-sun.png)  
-light: tab 9 January: January 3 2027 (Sun)
-
-- light: tab 9 January: opened January 3 2027 (Sun)
-
-![light: tab 9 January: January 3 2027 (Sun) > Go to today (changed)](shots/024-light-tab-9-january-january-3-2027-sun-go-to-today-changed.png)  
-light: tab 9 January: January 3 2027 (Sun) > Go to today (changed)
-
-![light: tab 9 January: January 3 2027 (Sun) > Calendars (changed)](shots/025-light-tab-9-january-january-3-2027-sun-calendars-changed.png)  
-light: tab 9 January: January 3 2027 (Sun) > Calendars (changed)
-
-![light: tab 9 January: January 3 2027 (Sun) > Settings](shots/026-light-tab-9-january-january-3-2027-sun-settings.png)  
-light: tab 9 January: January 3 2027 (Sun) > Settings
-
-![light: tab 9 January: January 3 2027 (Sun) > More (changed)](shots/027-light-tab-9-january-january-3-2027-sun-more-changed.png)  
-light: tab 9 January: January 3 2027 (Sun) > More (changed)
-
-![light: tab New event](shots/028-light-tab-new-event.png)  
-light: tab New event
-
-![light: tab Show a smaller month, with the day's events under it](shots/029-light-tab-show-a-smaller-month-with-the-day-s-events-under-i.png)  
+![light: tab Show a smaller month, with the day's events under it](shots/013-light-tab-show-a-smaller-month-with-the-day-s-events-under-i.png)  
 light: tab Show a smaller month, with the day's events under it
 
-![light: top bar Calendars](shots/030-light-top-bar-calendars.png)  
-light: top bar Calendars
+![light: tab Calendars](shots/014-light-tab-calendars.png)  
+light: tab Calendars
 
-![light: top bar More](shots/031-light-top-bar-more.png)  
-light: top bar More
+![light: tab Month](shots/015-light-tab-month.png)  
+light: tab Month
 
-![light: top bar Week](shots/032-light-top-bar-week.png)  
-light: top bar Week
+![light: tab Month: Where it's kept: On your account. Tap to change](shots/016-light-tab-month-where-it-s-kept-on-your-account-tap-to-chang.png)  
+light: tab Month: Where it's kept: On your account. Tap to change
 
-![light: top bar Day](shots/033-light-top-bar-day.png)  
-light: top bar Day
+- light: tab Month: opened Where it's kept: On your account. Tap to change
 
-![light: top bar Agenda](shots/034-light-top-bar-agenda.png)  
-light: top bar Agenda
+![light: tab Add](shots/017-light-tab-add.png)  
+light: tab Add
 
-![light: top bar Year](shots/035-light-top-bar-year.png)  
-light: top bar Year
+![light: tab Today](shots/018-light-tab-today.png)  
+light: tab Today
 
-![light: settings](shots/036-light-settings.png)  
+![light: tab Menu](shots/019-light-tab-menu.png)  
+light: tab Menu
+
+![light: settings](shots/020-light-settings.png)  
 light: settings
 
-![Settings > Calendar links, None yet](shots/037-settings-calendar-links-none-yet.png)  
-Settings > Calendar links, None yet
+![Settings > Accounts and sync, Not set up](shots/021-settings-accounts-and-sync-not-set-up.png)  
+Settings > Accounts and sync, Not set up
 
-- Settings > Calendar links, None yet: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up: opened a new screen or dialog
 
-![Settings > Sharing calendars](shots/038-settings-sharing-calendars.png)  
-Settings > Sharing calendars
+![Settings > Accounts and sync, Not set up > Plenty Connect, Not set up](shots/022-settings-accounts-and-sync-not-set-up-plenty-connect-not-set.png)  
+Settings > Accounts and sync, Not set up > Plenty Connect, Not set up
 
-- Settings > Sharing calendars: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up > Plenty Connect, Not set up: opened a new screen or dialog
 
-![Settings > New events and lists](shots/039-settings-new-events-and-lists.png)  
+![Settings > Accounts and sync, Not set up > Show calendars from phone accounts](shots/023-settings-accounts-and-sync-not-set-up-show-calendars-from-ph.png)  
+Settings > Accounts and sync, Not set up > Show calendars from phone accounts
+
+- Settings > Accounts and sync, Not set up > Show calendars from phone accounts: opened a new screen or dialog
+
+![Settings > Accounts and sync, Not set up > About Show calendars from phone accounts](shots/024-settings-accounts-and-sync-not-set-up-about-show-calendars-f.png)  
+Settings > Accounts and sync, Not set up > About Show calendars from phone accounts
+
+- Settings > Accounts and sync, Not set up > About Show calendars from phone accounts: opened a new screen or dialog
+
+- Settings > Accounts and sync, Not set up > Get DAVx⁵ (free on F-Droid): opened another app (com.android.chrome)
+
+- Settings > Accounts and sync, Not set up > Add an account: opened another app (com.android.settings)
+
+![Settings > Calendars, 1 calendar](shots/025-settings-calendars-1-calendar.png)  
+Settings > Calendars, 1 calendar
+
+- Settings > Calendars, 1 calendar: opened a new screen or dialog
+
+![Settings > Calendars, 1 calendar > Calendars from phone accounts](shots/026-settings-calendars-1-calendar-calendars-from-phone-accounts.png)  
+Settings > Calendars, 1 calendar > Calendars from phone accounts
+
+- Settings > Calendars, 1 calendar > Calendars from phone accounts: opened a new screen or dialog
+
+![Settings > Calendars, 1 calendar > How sharing works](shots/027-settings-calendars-1-calendar-how-sharing-works.png)  
+Settings > Calendars, 1 calendar > How sharing works
+
+- Settings > Calendars, 1 calendar > How sharing works: opened a new screen or dialog
+
+![Settings > Calendars, 1 calendar > Plenty Connect](shots/028-settings-calendars-1-calendar-plenty-connect.png)  
+Settings > Calendars, 1 calendar > Plenty Connect
+
+- Settings > Calendars, 1 calendar > Plenty Connect: opened a new screen or dialog
+
+![Settings > Calendars, 1 calendar > Add a linked calendar](shots/029-settings-calendars-1-calendar-add-a-linked-calendar.png)  
+Settings > Calendars, 1 calendar > Add a linked calendar
+
+- Settings > Calendars, 1 calendar > Add a linked calendar: opened a new screen or dialog
+
+![Settings > Calendars, 1 calendar > Local calendar. On this phone · not connected to a server](shots/030-settings-calendars-1-calendar-local-calendar-on-this-phone-n.png)  
+Settings > Calendars, 1 calendar > Local calendar. On this phone · not connected to a server
+
+- Settings > Calendars, 1 calendar > Local calendar. On this phone · not connected to a server: opened a new screen or dialog
+
+![Settings > New events and lists](shots/031-settings-new-events-and-lists.png)  
 Settings > New events and lists
 
 - Settings > New events and lists: opened a new screen or dialog
 
-![Settings > Views](shots/040-settings-views.png)  
+![Settings > New events and lists > Calendar for new events, Last used one](shots/032-settings-new-events-and-lists-calendar-for-new-events-last-u.png)  
+Settings > New events and lists > Calendar for new events, Last used one
+
+- Settings > New events and lists > Calendar for new events, Last used one: opened a new screen or dialog
+
+![Settings > New events and lists > Starts at, Next full hour](shots/033-settings-new-events-and-lists-starts-at-next-full-hour.png)  
+Settings > New events and lists > Starts at, Next full hour
+
+- Settings > New events and lists > Starts at, Next full hour: opened a new screen or dialog
+
+![Settings > New events and lists > Lasts, 0 minutes](shots/034-settings-new-events-and-lists-lasts-0-minutes.png)  
+Settings > New events and lists > Lasts, 0 minutes
+
+- Settings > New events and lists > Lasts, 0 minutes: opened a new screen or dialog
+
+![Settings > Views](shots/035-settings-views.png)  
 Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Widgets](shots/041-settings-widgets.png)  
+![Settings > Views > Calendars](shots/036-settings-views-calendars.png)  
+Settings > Views > Calendars
+
+- Settings > Views > Calendars: opened a new screen or dialog
+
+- Settings > Views > Highlight weekends: changed something on the page
+
+![Settings > Views > Highlight weekends (changed)](shots/037-settings-views-highlight-weekends-changed.png)  
+Settings > Views > Highlight weekends (changed)
+
+![Settings > Views > Start the day at, 7 AM](shots/038-settings-views-start-the-day-at-7-am.png)  
+Settings > Views > Start the day at, 7 AM
+
+- Settings > Views > Start the day at, 7 AM: opened a new screen or dialog
+
+- Settings > Views > Start the week with today: changed something on the page
+
+![Settings > Views > Start the week with today (changed)](shots/039-settings-views-start-the-week-with-today-changed.png)  
+Settings > Views > Start the week with today (changed)
+
+- Settings > Views > Change how many days show: changed something on the page
+
+![Settings > Views > Change how many days show (changed)](shots/040-settings-views-change-how-many-days-show-changed.png)  
+Settings > Views > Change how many days show (changed)
+
+![Settings > Views > About Change how many days show](shots/041-settings-views-about-change-how-many-days-show.png)  
+Settings > Views > About Change how many days show
+
+- Settings > Views > About Change how many days show: opened a new screen or dialog
+
+- Settings > Views > All-night events at the top: changed something on the page
+
+![Settings > Views > All-night events at the top (changed)](shots/042-settings-views-all-night-events-at-the-top-changed.png)  
+Settings > Views > All-night events at the top (changed)
+
+![Settings > Views > About All-night events at the top](shots/043-settings-views-about-all-night-events-at-the-top.png)  
+Settings > Views > About All-night events at the top
+
+- Settings > Views > About All-night events at the top: opened a new screen or dialog
+
+- Settings > Views > Week numbers: changed something on the page
+
+![Settings > Views > Week numbers (changed)](shots/044-settings-views-week-numbers-changed.png)  
+Settings > Views > Week numbers (changed)
+
+- Settings > Views > Grid lines: changed something on the page
+
+![Settings > Views > Grid lines (changed)](shots/045-settings-views-grid-lines-changed.png)  
+Settings > Views > Grid lines (changed)
+
+![Settings > Widgets](shots/046-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/042-settings-set-as-default.png)  
-Settings > Set as default
+![Settings > Widgets > Widget colours](shots/047-settings-widgets-widget-colours.png)  
+Settings > Widgets > Widget colours
 
-- Settings > Set as default: opened a new screen or dialog
+- Settings > Widgets > Widget colours: opened a new screen or dialog
 
-![Settings > About Set as default](shots/043-settings-about-set-as-default.png)  
-Settings > About Set as default
+![Settings > Widgets > About Widget colours](shots/048-settings-widgets-about-widget-colours.png)  
+Settings > Widgets > About Widget colours
 
-- Settings > About Set as default: opened a new screen or dialog
+- Settings > Widgets > About Widget colours: opened a new screen or dialog
 
-![Settings > Make it yours](shots/044-settings-make-it-yours.png)  
+![Settings > Widgets > The list widget opens, Daily view](shots/049-settings-widgets-the-list-widget-opens-daily-view.png)  
+Settings > Widgets > The list widget opens, Daily view
+
+- Settings > Widgets > The list widget opens, Daily view: opened a new screen or dialog
+
+![Settings > Make it yours](shots/050-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/045-settings-accessibility.png)  
-Settings > Accessibility
+![Settings > Make it yours > Light or dark, Follow phone](shots/051-settings-make-it-yours-light-or-dark-follow-phone.png)  
+Settings > Make it yours > Light or dark, Follow phone
 
-- Settings > Accessibility: opened a new screen or dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
 
-![Settings > Language and region](shots/046-settings-language-and-region.png)  
-Settings > Language and region
+![Settings > Make it yours > About Light or dark](shots/052-settings-make-it-yours-about-light-or-dark.png)  
+Settings > Make it yours > About Light or dark
 
-- Settings > Language and region: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
 
-![Settings > Reminders](shots/047-settings-reminders.png)  
-Settings > Reminders
+![Settings > Make it yours > Style, Plenty](shots/053-settings-make-it-yours-style-plenty.png)  
+Settings > Make it yours > Style, Plenty
 
-- Settings > Reminders: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
 
-- Settings > Notification settings: opened another app (com.android.settings)
+![Settings > Make it yours > About Style](shots/054-settings-make-it-yours-about-style.png)  
+Settings > Make it yours > About Style
 
-![Settings > About Notification settings](shots/048-settings-about-notification-settings.png)  
-Settings > About Notification settings
+- Settings > Make it yours > About Style: opened a new screen or dialog
 
-- Settings > About Notification settings: opened a new screen or dialog
+- Settings > Make it yours > True black in dark mode: changed something on the page
 
-![Settings > Plenty Connect](shots/049-settings-plenty-connect.png)  
-Settings > Plenty Connect
+![Settings > Make it yours > True black in dark mode (changed)](shots/055-settings-make-it-yours-true-black-in-dark-mode-changed.png)  
+Settings > Make it yours > True black in dark mode (changed)
 
-- Settings > Plenty Connect: opened a new screen or dialog
+![Settings > Make it yours > About True black in dark mode](shots/056-settings-make-it-yours-about-true-black-in-dark-mode.png)  
+Settings > Make it yours > About True black in dark mode
 
-![Settings > Accounts and sync](shots/050-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
 
-- Settings > Accounts and sync: opened a new screen or dialog
+![Settings > Make it yours > Home Assistant colour, Teal #18BCF2](shots/057-settings-make-it-yours-home-assistant-colour-teal-18bcf2.png)  
+Settings > Make it yours > Home Assistant colour, Teal #18BCF2
 
-![Settings > Phone calendars, Off](shots/051-settings-phone-calendars-off.png)  
-Settings > Phone calendars, Off
+- Settings > Make it yours > Home Assistant colour, Teal #18BCF2: opened a new screen or dialog
 
-- Settings > Phone calendars, Off: opened a new screen or dialog
+![Settings > Make it yours > About Home Assistant colour](shots/058-settings-make-it-yours-about-home-assistant-colour.png)  
+Settings > Make it yours > About Home Assistant colour
 
-![Settings > Your data](shots/052-settings-your-data.png)  
-Settings > Your data
+- Settings > Make it yours > About Home Assistant colour: opened a new screen or dialog
 
-- Settings > Your data: opened a new screen or dialog
+![Settings > Make it yours > Use the Plenty Apps colours](shots/059-settings-make-it-yours-use-the-plenty-apps-colours.png)  
+Settings > Make it yours > Use the Plenty Apps colours
 
-![Settings > Back up events automatically](shots/053-settings-back-up-events-automatically.png)  
-Settings > Back up events automatically
-
-- Settings > Back up events automatically: opened a new screen or dialog
-
-![Settings > About Back up events automatically](shots/054-settings-about-back-up-events-automatically.png)  
-Settings > About Back up events automatically
-
-- Settings > About Back up events automatically: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/055-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen or dialog
-
-![Settings > About Recycle bin](shots/056-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/057-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/058-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/059-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
+- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
 
 
 ## dark (true black)
@@ -286,219 +306,124 @@ dark (true black): main screen: Go to next month
 
 - dark (true black): main screen: opened Go to next month
 
-![dark (true black): main screen: Go to next month > Go to today (changed)](shots/068-dark-true-black-main-screen-go-to-next-month-go-to-today-cha.png)  
-dark (true black): main screen: Go to next month > Go to today (changed)
+![dark (true black): main screen: Go to next month > Settings](shots/068-dark-true-black-main-screen-go-to-next-month-settings.png)  
+dark (true black): main screen: Go to next month > Settings
 
-![dark (true black): tab 3 January](shots/069-dark-true-black-tab-3-january.png)  
-dark (true black): tab 3 January
+![dark (true black): main screen: Go to next month > Go to previous month (changed)](shots/069-dark-true-black-main-screen-go-to-next-month-go-to-previous-.png)  
+dark (true black): main screen: Go to next month > Go to previous month (changed)
 
-![dark (true black): tab 3 January: January 3 2027 (Sun)](shots/070-dark-true-black-tab-3-january-january-3-2027-sun.png)  
-dark (true black): tab 3 January: January 3 2027 (Sun)
+![dark (true black): main screen: Go to next month > January 2027 (changed)](shots/070-dark-true-black-main-screen-go-to-next-month-january-2027-ch.png)  
+dark (true black): main screen: Go to next month > January 2027 (changed)
 
-- dark (true black): tab 3 January: opened January 3 2027 (Sun)
+![dark (true black): main screen: Go to next month > Go to next month (changed)](shots/071-dark-true-black-main-screen-go-to-next-month-go-to-next-mont.png)  
+dark (true black): main screen: Go to next month > Go to next month (changed)
 
-![dark (true black): tab 4 January](shots/071-dark-true-black-tab-4-january.png)  
-dark (true black): tab 4 January
-
-![dark (true black): tab 4 January: January 3 2027 (Sun)](shots/072-dark-true-black-tab-4-january-january-3-2027-sun.png)  
-dark (true black): tab 4 January: January 3 2027 (Sun)
-
-- dark (true black): tab 4 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 5 January](shots/073-dark-true-black-tab-5-january.png)  
-dark (true black): tab 5 January
-
-![dark (true black): tab 5 January: January 3 2027 (Sun)](shots/074-dark-true-black-tab-5-january-january-3-2027-sun.png)  
-dark (true black): tab 5 January: January 3 2027 (Sun)
-
-- dark (true black): tab 5 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 6 January](shots/075-dark-true-black-tab-6-january.png)  
-dark (true black): tab 6 January
-
-![dark (true black): tab 6 January: January 3 2027 (Sun)](shots/076-dark-true-black-tab-6-january-january-3-2027-sun.png)  
-dark (true black): tab 6 January: January 3 2027 (Sun)
-
-- dark (true black): tab 6 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 7 January](shots/077-dark-true-black-tab-7-january.png)  
-dark (true black): tab 7 January
-
-![dark (true black): tab 7 January: January 3 2027 (Sun)](shots/078-dark-true-black-tab-7-january-january-3-2027-sun.png)  
-dark (true black): tab 7 January: January 3 2027 (Sun)
-
-- dark (true black): tab 7 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 8 January](shots/079-dark-true-black-tab-8-january.png)  
-dark (true black): tab 8 January
-
-![dark (true black): tab 8 January: January 3 2027 (Sun)](shots/080-dark-true-black-tab-8-january-january-3-2027-sun.png)  
-dark (true black): tab 8 January: January 3 2027 (Sun)
-
-- dark (true black): tab 8 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 9 January](shots/081-dark-true-black-tab-9-january.png)  
-dark (true black): tab 9 January
-
-![dark (true black): tab 9 January: January 3 2027 (Sun)](shots/082-dark-true-black-tab-9-january-january-3-2027-sun.png)  
-dark (true black): tab 9 January: January 3 2027 (Sun)
-
-- dark (true black): tab 9 January: opened January 3 2027 (Sun)
-
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Go to today (changed)](shots/083-dark-true-black-tab-9-january-january-3-2027-sun-go-to-today.png)  
-dark (true black): tab 9 January: January 3 2027 (Sun) > Go to today (changed)
-
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Calendars (changed)](shots/084-dark-true-black-tab-9-january-january-3-2027-sun-calendars-c.png)  
-dark (true black): tab 9 January: January 3 2027 (Sun) > Calendars (changed)
-
-![dark (true black): tab 9 January: January 3 2027 (Sun) > Settings](shots/085-dark-true-black-tab-9-january-january-3-2027-sun-settings.png)  
-dark (true black): tab 9 January: January 3 2027 (Sun) > Settings
-
-![dark (true black): tab 9 January: January 3 2027 (Sun) > More (changed)](shots/086-dark-true-black-tab-9-january-january-3-2027-sun-more-change.png)  
-dark (true black): tab 9 January: January 3 2027 (Sun) > More (changed)
-
-![dark (true black): tab New event](shots/087-dark-true-black-tab-new-event.png)  
-dark (true black): tab New event
-
-![dark (true black): tab Show a smaller month, with the day's events under it](shots/088-dark-true-black-tab-show-a-smaller-month-with-the-day-s-even.png)  
+![dark (true black): tab Show a smaller month, with the day's events under it](shots/072-dark-true-black-tab-show-a-smaller-month-with-the-day-s-even.png)  
 dark (true black): tab Show a smaller month, with the day's events under it
 
-![dark (true black): top bar Calendars](shots/089-dark-true-black-top-bar-calendars.png)  
-dark (true black): top bar Calendars
+![dark (true black): tab Calendars](shots/073-dark-true-black-tab-calendars.png)  
+dark (true black): tab Calendars
 
-![dark (true black): top bar More](shots/090-dark-true-black-top-bar-more.png)  
-dark (true black): top bar More
+![dark (true black): tab Month](shots/074-dark-true-black-tab-month.png)  
+dark (true black): tab Month
 
-![dark (true black): top bar Week](shots/091-dark-true-black-top-bar-week.png)  
-dark (true black): top bar Week
+![dark (true black): tab Month: Where it's kept: On your account. Tap to change](shots/075-dark-true-black-tab-month-where-it-s-kept-on-your-account-ta.png)  
+dark (true black): tab Month: Where it's kept: On your account. Tap to change
 
-![dark (true black): top bar Day](shots/092-dark-true-black-top-bar-day.png)  
-dark (true black): top bar Day
+- dark (true black): tab Month: opened Where it's kept: On your account. Tap to change
 
-![dark (true black): top bar Agenda](shots/093-dark-true-black-top-bar-agenda.png)  
-dark (true black): top bar Agenda
+![dark (true black): tab Add](shots/076-dark-true-black-tab-add.png)  
+dark (true black): tab Add
 
-![dark (true black): top bar Year](shots/094-dark-true-black-top-bar-year.png)  
-dark (true black): top bar Year
+![dark (true black): tab Today](shots/077-dark-true-black-tab-today.png)  
+dark (true black): tab Today
 
-![dark (true black): settings](shots/095-dark-true-black-settings.png)  
+![dark (true black): tab Menu](shots/078-dark-true-black-tab-menu.png)  
+dark (true black): tab Menu
+
+![dark (true black): settings](shots/079-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Calendar links, None yet](shots/096-settings-calendar-links-none-yet.png)  
-Settings > Calendar links, None yet
+![Settings > Accounts and sync, Not set up](shots/080-settings-accounts-and-sync-not-set-up.png)  
+Settings > Accounts and sync, Not set up
 
-- Settings > Calendar links, None yet: opened a new screen or dialog
+- Settings > Accounts and sync, Not set up: opened a new screen or dialog
 
-![Settings > Sharing calendars](shots/097-settings-sharing-calendars.png)  
-Settings > Sharing calendars
+![Settings > Calendars, 1 calendar](shots/081-settings-calendars-1-calendar.png)  
+Settings > Calendars, 1 calendar
 
-- Settings > Sharing calendars: opened a new screen or dialog
+- Settings > Calendars, 1 calendar: opened a new screen or dialog
 
-![Settings > New events and lists](shots/098-settings-new-events-and-lists.png)  
+![Settings > New events and lists](shots/082-settings-new-events-and-lists.png)  
 Settings > New events and lists
 
 - Settings > New events and lists: opened a new screen or dialog
 
-![Settings > Views](shots/099-settings-views.png)  
+![Settings > Views](shots/083-settings-views.png)  
 Settings > Views
 
 - Settings > Views: opened a new screen or dialog
 
-![Settings > Widgets](shots/100-settings-widgets.png)  
+![Settings > Widgets](shots/084-settings-widgets.png)  
 Settings > Widgets
 
 - Settings > Widgets: opened a new screen or dialog
 
-![Settings > Set as default](shots/101-settings-set-as-default.png)  
-Settings > Set as default
-
-- Settings > Set as default: opened a new screen or dialog
-
-![Settings > About Set as default](shots/102-settings-about-set-as-default.png)  
-Settings > About Set as default
-
-- Settings > About Set as default: opened a new screen or dialog
-
-![Settings > Make it yours](shots/103-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/085-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/104-settings-accessibility.png)  
+![Settings > Accessibility](shots/086-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/105-settings-language-and-region.png)  
+![Settings > Language and region](shots/087-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders](shots/106-settings-reminders.png)  
+![Settings > Reminders](shots/088-settings-reminders.png)  
 Settings > Reminders
 
 - Settings > Reminders: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/107-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/089-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/108-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Accounts and sync](shots/109-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
-
-- Settings > Accounts and sync: opened a new screen or dialog
-
-![Settings > Phone calendars, Off](shots/110-settings-phone-calendars-off.png)  
-Settings > Phone calendars, Off
-
-- Settings > Phone calendars, Off: opened a new screen or dialog
-
-![Settings > Your data](shots/111-settings-your-data.png)  
+![Settings > Your data](shots/090-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Back up events automatically](shots/112-settings-back-up-events-automatically.png)  
-Settings > Back up events automatically
-
-- Settings > Back up events automatically: opened a new screen or dialog
-
-![Settings > About Back up events automatically](shots/113-settings-about-back-up-events-automatically.png)  
-Settings > About Back up events automatically
-
-- Settings > About Back up events automatically: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/114-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/091-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/115-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/092-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/116-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/093-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/117-settings-advanced.png)  
+![Settings > Advanced](shots/094-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/118-settings-about.png)  
+![Settings > About](shots/095-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -507,5 +432,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/119-app-drawer.png)  
+![app drawer](shots/096-app-drawer.png)  
 app drawer
