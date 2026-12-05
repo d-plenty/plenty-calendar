@@ -1,9 +1,9 @@
 # screens-small-phone: success
 
-- commit: c5abd84314bbe06dd1077a7352a4c21fd0ea6d3d
+- commit: 357fdb8e1a019aa25cac96a4e57d4a8e4a26ad1c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47391153848
-- time: 2026-12-04T18:09:25Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47450305146
+- time: 2026-12-05T00:44:24Z
 
 ## Errors
 ```
@@ -48,7 +48,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/app/src/main/kotlin/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796406634592.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796428469682.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/build/reports/problems/problems-report.html
 
@@ -58,7 +58,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m
+BUILD SUCCESSFUL in 2m 36s
 66 actionable tasks: 66 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-calendar/plenty-calendar/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
