@@ -178,8 +178,6 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
-- Settings > Help: opened another app (com.android.chrome)
-
 
 ## dark (true black)
 
@@ -352,8 +350,6 @@ Settings > Privacy and security
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened in the browser (already open)
 
 
 ## The icon on the home screen
