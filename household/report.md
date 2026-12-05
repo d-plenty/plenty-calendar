@@ -2,14 +2,7 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Widgets > Widget colours > 6 Sunday**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > Workout**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > Meeting with John**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > 7 Monday**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > Library**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > Lunch with Mary**
-- Nothing happened after tapping **Settings > Widgets > Widget colours > Coffee time**
-- Leave and join again: no Plenty Connect page in Settings
+None found.
 Screen: normal, 1080x2400
 
 
@@ -99,189 +92,49 @@ light: tab Menu
 ![light: settings](shots/023-light-settings.png)  
 light: settings
 
-![Settings > Accounts and sync, Connected](shots/024-settings-accounts-and-sync-connected.png)  
-Settings > Accounts and sync, Connected
+![Settings > Plenty Connect, Connected](shots/024-settings-plenty-connect-connected.png)  
+Settings > Plenty Connect, Connected
 
-- Settings > Accounts and sync, Connected: opened a new screen or dialog
+- Settings > Plenty Connect, Connected: opened a new screen or dialog
 
-![Settings > Accounts and sync, Connected > Plenty Connect, Connected to The Testers](shots/025-settings-accounts-and-sync-connected-plenty-connect-connecte.png)  
-Settings > Accounts and sync, Connected > Plenty Connect, Connected to The Testers
+![Settings > Plenty Connect, Connected > Sync now](shots/025-settings-plenty-connect-connected-sync-now.png)  
+Settings > Plenty Connect, Connected > Sync now
 
-- Settings > Accounts and sync, Connected > Plenty Connect, Connected to The Testers: opened a new screen or dialog
-
-![Settings > Accounts and sync, Connected > Show calendars from phone accounts](shots/026-settings-accounts-and-sync-connected-show-calendars-from-pho.png)  
-Settings > Accounts and sync, Connected > Show calendars from phone accounts
-
-- Settings > Accounts and sync, Connected > Show calendars from phone accounts: opened a new screen or dialog
-
-![Settings > Accounts and sync, Connected > About Show calendars from phone accounts](shots/027-settings-accounts-and-sync-connected-about-show-calendars-fr.png)  
-Settings > Accounts and sync, Connected > About Show calendars from phone accounts
-
-- Settings > Accounts and sync, Connected > About Show calendars from phone accounts: opened a new screen or dialog
-
-- Settings > Accounts and sync, Connected > Get DAVx⁵ (free on F-Droid): opened another app (com.android.chrome)
-
-- Settings > Accounts and sync, Connected > Add an account: opened another app (com.android.settings)
-
-![Settings > Calendars, 6 calendars](shots/028-settings-calendars-6-calendars.png)  
-Settings > Calendars, 6 calendars
-
-- Settings > Calendars, 6 calendars: opened a new screen or dialog
-
-![Settings > Calendars, 6 calendars > From your old phone (calendar). Synced](shots/029-settings-calendars-6-calendars-from-your-old-phone-calendar-.png)  
-Settings > Calendars, 6 calendars > From your old phone (calendar). Synced
-
-- Settings > Calendars, 6 calendars > From your old phone (calendar). Synced: opened a new screen or dialog
-
-![Settings > New events and lists](shots/030-settings-new-events-and-lists.png)  
-Settings > New events and lists
-
-- Settings > New events and lists: opened a new screen or dialog
-
-![Settings > New events and lists > Calendar for new events, Last used one](shots/031-settings-new-events-and-lists-calendar-for-new-events-last-u.png)  
-Settings > New events and lists > Calendar for new events, Last used one
-
-- Settings > New events and lists > Calendar for new events, Last used one: opened a new screen or dialog
-
-![Settings > New events and lists > Starts at, Next full hour](shots/032-settings-new-events-and-lists-starts-at-next-full-hour.png)  
-Settings > New events and lists > Starts at, Next full hour
-
-- Settings > New events and lists > Starts at, Next full hour: opened a new screen or dialog
-
-![Settings > New events and lists > Lasts, 0 minutes](shots/033-settings-new-events-and-lists-lasts-0-minutes.png)  
-Settings > New events and lists > Lasts, 0 minutes
-
-- Settings > New events and lists > Lasts, 0 minutes: opened a new screen or dialog
-
-- Settings > New events and lists > Dim ticked tasks: changed something on the page
-
-![Settings > New events and lists > Dim ticked tasks (changed)](shots/034-settings-new-events-and-lists-dim-ticked-tasks-changed.png)  
-Settings > New events and lists > Dim ticked tasks (changed)
-
-- Settings > New events and lists > Show descriptions: changed something on the page
-
-![Settings > New events and lists > Show descriptions (changed)](shots/035-settings-new-events-and-lists-show-descriptions-changed.png)  
-Settings > New events and lists > Show descriptions (changed)
-
-- Settings > New events and lists > Description instead of place: changed something on the page
-
-![Settings > New events and lists > Description instead of place (changed)](shots/036-settings-new-events-and-lists-description-instead-of-place-c.png)  
-Settings > New events and lists > Description instead of place (changed)
-
-![Settings > New events and lists > About Description instead of place](shots/037-settings-new-events-and-lists-about-description-instead-of-p.png)  
-Settings > New events and lists > About Description instead of place
-
-- Settings > New events and lists > About Description instead of place: opened a new screen or dialog
-
-![Settings > Views](shots/038-settings-views.png)  
-Settings > Views
-
-- Settings > Views: opened a new screen or dialog
-
-![Settings > Views > Calendars](shots/039-settings-views-calendars.png)  
-Settings > Views > Calendars
-
-- Settings > Views > Calendars: opened a new screen or dialog
-
-- Settings > Views > Highlight weekends: changed something on the page
-
-![Settings > Views > Highlight weekends (changed)](shots/040-settings-views-highlight-weekends-changed.png)  
-Settings > Views > Highlight weekends (changed)
-
-![Settings > Views > Start the day at, 7 AM](shots/041-settings-views-start-the-day-at-7-am.png)  
-Settings > Views > Start the day at, 7 AM
-
-- Settings > Views > Start the day at, 7 AM: opened a new screen or dialog
-
-- Settings > Views > Start the week with today: changed something on the page
-
-![Settings > Views > Start the week with today (changed)](shots/042-settings-views-start-the-week-with-today-changed.png)  
-Settings > Views > Start the week with today (changed)
-
-- Settings > Views > Change how many days show: changed something on the page
-
-![Settings > Views > Change how many days show (changed)](shots/043-settings-views-change-how-many-days-show-changed.png)  
-Settings > Views > Change how many days show (changed)
-
-![Settings > Views > About Change how many days show](shots/044-settings-views-about-change-how-many-days-show.png)  
-Settings > Views > About Change how many days show
-
-- Settings > Views > About Change how many days show: opened a new screen or dialog
-
-- Settings > Views > All-night events at the top: changed something on the page
-
-![Settings > Views > All-night events at the top (changed)](shots/045-settings-views-all-night-events-at-the-top-changed.png)  
-Settings > Views > All-night events at the top (changed)
-
-![Settings > Views > About All-night events at the top](shots/046-settings-views-about-all-night-events-at-the-top.png)  
-Settings > Views > About All-night events at the top
-
-- Settings > Views > About All-night events at the top: opened a new screen or dialog
-
-- Settings > Views > Week numbers: changed something on the page
-
-![Settings > Views > Week numbers (changed)](shots/047-settings-views-week-numbers-changed.png)  
-Settings > Views > Week numbers (changed)
-
-- Settings > Views > Grid lines: changed something on the page
-
-![Settings > Views > Grid lines (changed)](shots/048-settings-views-grid-lines-changed.png)  
-Settings > Views > Grid lines (changed)
-
-![Settings > Widgets](shots/049-settings-widgets.png)  
-Settings > Widgets
-
-- Settings > Widgets: opened a new screen or dialog
-
-![Settings > Widgets > Widget colours](shots/050-settings-widgets-widget-colours.png)  
-Settings > Widgets > Widget colours
-
-- Settings > Widgets > Widget colours: opened a new screen or dialog
-
-- Settings > Widgets > Widget colours > 6 Sunday: **nothing happened**
-
-- Settings > Widgets > Widget colours > Workout: **nothing happened**
-
-- Settings > Widgets > Widget colours > Meeting with John: **nothing happened**
-
-- Settings > Widgets > Widget colours > 7 Monday: **nothing happened**
-
-- Settings > Widgets > Widget colours > Library: **nothing happened**
-
-- Settings > Widgets > Widget colours > Lunch with Mary: **nothing happened**
-
-- Settings > Widgets > Widget colours > Coffee time: **nothing happened**
-
-![Settings > Widgets > Widget colours > OK](shots/051-settings-widgets-widget-colours-ok.png)  
-Settings > Widgets > Widget colours > OK
-
-- Settings > Widgets > Widget colours > OK: opened a new screen or dialog
+- Settings > Plenty Connect, Connected > Sync now: opened a new screen or dialog
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_phbXY3at.", "removed", null], ["Work phone", "dev_vj4qrd-m.", "on", null], ["Google sdk_gphone64_x86_64", "dev_dlhqUkAE.", "on", null]], "records": {"calendars": {"dev_dlhqUkAE.": 2, "dev_vj4qrd-m.": 1}, "events": {"dev_dlhqUkAE.": 1, "dev_vj4qrd-m.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_A56XPlJX.", "removed", null], ["Work phone", "dev_4fTLyZYw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_8vFcdJyc.", "on", null]], "records": {"calendars": {"dev_4fTLyZYw.": 1, "dev_8vFcdJyc.": 2}, "events": {"dev_4fTLyZYw.": 1, "dev_8vFcdJyc.": 1}}}
 
-![reinstalled: first open 1](shots/052-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/026-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/053-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/027-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/054-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/028-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/055-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/029-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/056-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/030-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_phbXY3at.", "removed", null], ["Work phone", "dev_vj4qrd-m.", "on", null], ["Google sdk_gphone64_x86_64", "dev_dlhqUkAE.", "removed", "dev_bUoi3pg3yIXR"], ["Google sdk_gphone64_x86_64", "dev_bUoi3pg3.", "on", null]], "records": {"calendars": {"dev_bUoi3pg3.": 2, "dev_vj4qrd-m.": 1}, "events": {"dev_bUoi3pg3.": 1, "dev_vj4qrd-m.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_A56XPlJX.", "removed", null], ["Work phone", "dev_4fTLyZYw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_8vFcdJyc.", "removed", "dev_Wp_IYzwu1-vM"], ["Google sdk_gphone64_x86_64", "dev_Wp_IYzwu.", "on", null]], "records": {"calendars": {"dev_4fTLyZYw.": 1, "dev_Wp_IYzwu.": 2}, "events": {"dev_4fTLyZYw.": 1, "dev_Wp_IYzwu.": 1}}}
 
-![reinstalled: main screen](shots/057-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/031-reinstalled-main-screen.png)  
 reinstalled: main screen
+
+![Plenty Connect page](shots/032-plenty-connect-page.png)  
+Plenty Connect page
+
+![left Plenty Connect](shots/033-left-plenty-connect.png)  
+left Plenty Connect
+
+- left and joined again: {"devices": [["Old Pixel", "dev_A56XPlJX.", "removed", null], ["Work phone", "dev_4fTLyZYw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_8vFcdJyc.", "removed", "dev_Wp_IYzwu1-vM"], ["Google sdk_gphone64_x86_64", "dev_Wp_IYzwu.", "on", null]], "records": {"calendars": {"dev_4fTLyZYw.": 1, "dev_Wp_IYzwu.": 2}, "events": {"dev_4fTLyZYw.": 1, "dev_Wp_IYzwu.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -298,5 +151,5 @@ reinstalled: main screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-RwM2lM
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-TO6cAt
 ```
