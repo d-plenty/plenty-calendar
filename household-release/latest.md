@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: b3298df7951dd40516e4f80bf88bb1fc17d71632
+- commit: cf8cffd85fd8480c66483a8c8e8cf87eb6c78a27
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47519004103
-- time: 2026-12-05T12:39:19Z
+- run: https://github.com/plentysoftware/plenty-calendar/actions/runs/47523257482
+- time: 2026-12-05T13:27:05Z
 
 ## Errors
 ```
@@ -90,7 +90,7 @@ w: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-co
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796473492731.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796476360488.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -100,7 +100,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 4s
+BUILD SUCCESSFUL in 3m 58s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-calendar/plenty-calendar/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_wRi6ApRz.", "removed", null], ["Work phone", "dev_lsFSsGAp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_XtFqimMS.", "on", null]], "records": {"calendars": {"dev_XtFqimMS.": 2, "dev_lsFSsGAp.": 1}, "events": {"dev_XtFqimMS.": 1, "dev_lsFSsGAp.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_wRi6ApRz.", "removed", null], ["Work phone", "dev_lsFSsGAp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_XtFqimMS.", "removed", "dev_vzbrk5-mMUYu"], ["Google sdk_gphone64_x86_64", "dev_vzbrk5-m.", "on", null]], "records": {"calendars": {"dev_lsFSsGAp.": 1, "dev_vzbrk5-m.": 2}, "events": {"dev_lsFSsGAp.": 1, "dev_vzbrk5-m.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_wRi6ApRz.", "removed", null], ["Work phone", "dev_lsFSsGAp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_XtFqimMS.", "removed", "dev_vzbrk5-mMUYu"], ["Google sdk_gphone64_x86_64", "dev_vzbrk5-m.", "on", null]], "records": {"calendars": {"dev_lsFSsGAp.": 1, "dev_vzbrk5-m.": 2}, "events": {"dev_lsFSsGAp.": 1, "dev_vzbrk5-m.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_A9pLZmD3.", "removed", null], ["Work phone", "dev_vpAt1r38.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9vHJ8HmJ.", "on", null]], "records": {"calendars": {"dev_9vHJ8HmJ.": 2, "dev_vpAt1r38.": 1}, "events": {"dev_9vHJ8HmJ.": 1, "dev_vpAt1r38.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_A9pLZmD3.", "removed", null], ["Work phone", "dev_vpAt1r38.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9vHJ8HmJ.", "removed", "dev_1sAxIMe0ZOFi"], ["Google sdk_gphone64_x86_64", "dev_1sAxIMe0.", "on", null]], "records": {"calendars": {"dev_1sAxIMe0.": 2, "dev_vpAt1r38.": 1}, "events": {"dev_1sAxIMe0.": 1, "dev_vpAt1r38.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_A9pLZmD3.", "removed", null], ["Work phone", "dev_vpAt1r38.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9vHJ8HmJ.", "removed", "dev_1sAxIMe0ZOFi"], ["Google sdk_gphone64_x86_64", "dev_1sAxIMe0.", "on", null]], "records": {"calendars": {"dev_1sAxIMe0.": 2, "dev_vpAt1r38.": 1}, "events": {"dev_1sAxIMe0.": 1, "dev_vpAt1r38.": 1}}}
 0 problems
 ```
